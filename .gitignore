@@ -1,0 +1,23 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Obsidian local workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Local scratch & secrets (never commit)
+local/
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# Temporary / generated logs
+*.tmp
+*.log

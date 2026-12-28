@@ -1,0 +1,54 @@
+---
+title: "Ukagaka Tech Team (ukatech) & SSP Ecosystem"
+type: entity
+description: "現行の伺か技術標準・ベースウェア（SSP）・UKADOC 仕様書・主要 SHIORI 保守・AI 開発支援（MCP / ukagaka-developer）の中核を担う組織・プロジェクト群。"
+created: "2026-12-28"
+updated: "2026-12-28"
+tags:
+  - entity/organization
+  - ukagaka/ssp
+  - ukagaka/ukatech
+status: stable
+sources:
+  - id: initial-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
+generated:
+  by: knowledge-compiler/gemini-neon
+  at: "2026-12-28T08:15:00Z"
+x-kc-complements:
+  - "/wiki/sources/ukadoc-and-ukatech-specifications.md"
+  - "/wiki/sources/shiori-engines-catalog.md"
+  - "/wiki/sources/dev-tools-and-ai-workflows-catalog.md"
+aliases:
+  - "ukatech"
+  - "ばぐとら研究所"
+  - "SSP"
+---
+
+# Ukagaka Tech Team (`ukatech`) & SSP Ecosystem
+
+現代の伺か（Ukagaka）開発における事実上の技術中枢。**独立伺か研究施設 ばぐとら研究所（SSP 公式）**と **Ukagaka Tech Team (`ukatech`)** が、ベースウェア・仕様書・SHIORI 保守・メタ情報規格・AI 向け検索基盤を一体的に維持している。
+
+## Key Anchors
+
+| Asset | URL | Role |
+| :--- | :--- | :--- |
+| ばぐとら研究所（SSP 公式） | https://ssp.shillest.net/ | 基準ベースウェア SSP の配布元・総合ポータル |
+| `ukatech` GitHub Organization | https://github.com/ukatech | 仕様書・SHIORI・ツール群のオープンソース管理組織 |
+| UKADOC (`ukadoc-spec` / `ukadoc-ssp`) | https://ukatech.shillest.net/ukadoc-spec/ | 現行仕様書・SSP ヘルプ（GitHub Markdown 公開） |
+| `ukagaka-doc` MCP | https://ssp.shillest.net/ukadoc/mcp | AI エージェントから一次仕様・各 SHIORI docs を横断検索する MCP サーバー |
+| 里々 / 華和梨 公式保守 | https://github.com/ukatech/satoriya-shiori / https://github.com/ukatech/kawari | `satori-docs`・`kawari-docs` を含む本体・文書保守 |
+| `metainfo-standard` | https://github.com/ukatech/metainfo-standard | `.ukagaka/` メタ情報標準規格 |
+| `ukagaka-developer` | https://github.com/ukatech/ukagaka-developer | AI 協調制作スキル＆検証スクリプト群 |
+
+## Strategic Importance for This Vault
+
+- **仕様の最終基準**: 本 Vault において仕様の解釈が競合した場合、`ukatech` / UKADOC の一次文書および最新 SSP の実挙動を最優先とする。
+- **機械可読性の向上**: `ukadoc-spec` の Markdown 化、`llms.txt` 提供、`ukagaka-doc` MCP、`metainfo-standard` の整備により、人間だけでなく自動化ツールや AI エージェントからも正確に参照しやすい構造へ進化している。
+
+## Related Notes
+
+- [UKG-01: UKADOC & ukatech Specifications](../sources/ukadoc-and-ukatech-specifications.md)
+- [UKG-02: Basewares Catalog](../sources/basewares-catalog.md)
+- [UKG-03: SHIORI Engines Catalog](../sources/shiori-engines-catalog.md)
+- [UKG-05: Dev Tools & AI Workflows Catalog](../sources/dev-tools-and-ai-workflows-catalog.md)
