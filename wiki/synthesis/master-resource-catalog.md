@@ -14,9 +14,11 @@ sources:
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
   - id: shillest-ukaben-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-shillest-and-ukaben-survey.md"
+  - id: gap-fill-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
-  at: "2026-12-28T08:15:00Z"
+  at: "2026-12-28T10:30:00Z"
 x-kc-complements:
   - "/wiki/concepts/ukagaka-taxonomy-and-catalog-schema.md"
   - "/wiki/sources/ukadoc-and-ukatech-specifications.md"
@@ -39,12 +41,12 @@ aliases:
 
 | Code | Domain | Registered Entries | Detail Note |
 | :--- | :--- | :--- | :--- |
-| `UKG-01` | コア仕様・プロトコル・設定ファイル | 21 | [ukadoc-and-ukatech-specifications.md](../sources/ukadoc-and-ukatech-specifications.md) |
-| `UKG-02` | ベースウェア（実行基盤） | 9 | [basewares-catalog.md](../sources/basewares-catalog.md) |
+| `UKG-01` | コア仕様・プロトコル・設定ファイル | 27 | [ukadoc-and-ukatech-specifications.md](../sources/ukadoc-and-ukatech-specifications.md) |
+| `UKG-02` | ベースウェア（実行基盤） | 10 | [basewares-catalog.md](../sources/basewares-catalog.md) |
 | `UKG-03` | SHIORI（思考エンジン） | 9 | [shiori-engines-catalog.md](../sources/shiori-engines-catalog.md) |
-| `UKG-04` | 拡張モジュール・表現資産 | 7 | [extensions-and-assets-catalog.md](../sources/extensions-and-assets-catalog.md) |
-| `UKG-05` | 開発ツール・テンプレート・AI 支援 | 7 | [dev-tools-and-ai-workflows-catalog.md](../sources/dev-tools-and-ai-workflows-catalog.md) |
-| `UKG-06` | ポータル・配布・検索・コミュニティ | 9 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
+| `UKG-04` | 拡張モジュール・表現資産 | 11 | [extensions-and-assets-catalog.md](../sources/extensions-and-assets-catalog.md) |
+| `UKG-05` | 開発ツール・テンプレート・AI 支援 | 10 | [dev-tools-and-ai-workflows-catalog.md](../sources/dev-tools-and-ai-workflows-catalog.md) |
+| `UKG-06` | ポータル・配布・検索・コミュニティ | 11 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
 | `UKG-07` | 歴史・文化・消失アーカイブ | 4 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
 | `UKG-08` | 互換実装・検証観点（`nam` & `nanai-ghost`） | Reference Map | [nam-and-nanai-ghost-spec-reference-map.md](nam-and-nanai-ghost-spec-reference-map.md) |
 
@@ -64,7 +66,7 @@ aliases:
 | `UKG-01-10` | `UKG-01` | SAORI/1.0 & SAORI over DirectSSTP | https://ukatech.shillest.net/ukadoc-spec/spec_saori_ex.html | `primary` | `active` | - |
 | `UKG-01-11` | `UKG-01` | SSTP / DirectSSTP 仕様 | https://ukatech.shillest.net/ukadoc-spec/spec_sstp.html | `primary` | `active` | - |
 | `UKG-01-12` | `UKG-01` | プロパティシステム | https://ukatech.shillest.net/ukadoc-spec/list_propertysystem.html | `primary` | `active` | - |
-| `UKG-01-13` | `UKG-01` | DLL 共通仕様・MAKOTO・PLUGIN/2.0 | https://ukatech.shillest.net/ukadoc-spec/ | `primary` | `active` | https://github.com/ukatech/ukadoc-spec |
+| `UKG-01-13` | `UKG-01` | DLL 共通仕様 | https://ukatech.shillest.net/ukadoc-spec/spec_dll.html | `primary` | `active` | - |
 | `UKG-01-14` | `UKG-01` | ゴースト `descript.txt` | https://ukatech.shillest.net/ukadoc-spec/descript_ghost.html | `primary` | `active` | - |
 | `UKG-01-15` | `UKG-01` | シェル `descript.txt` | https://ukatech.shillest.net/ukadoc-spec/descript_shell.html | `primary` | `active` | - |
 | `UKG-01-16` | `UKG-01` | シェル `surfaces.txt` | https://ukatech.shillest.net/ukadoc-spec/descript_shell_surfaces.html | `primary` | `active` | - |
@@ -73,6 +75,12 @@ aliases:
 | `UKG-01-19` | `UKG-01` | ネットワーク更新（`updates2.dau`） | https://ukatech.shillest.net/ukadoc-spec/dev_update.html | `primary` | `active` | - |
 | `UKG-01-20` | `UKG-01` | MATERIA 仕様書（うさださくら） | https://usada.sakura.vg/contents/specification.html | `archive` | `legacy` | https://web.archive.org/web/*/https://usada.sakura.vg/contents/specification.html |
 | `UKG-01-21` | `UKG-01` | C.R.O.W. リファレンス | http://crow.aqrs.jp/reference/all/ | `archive` | `legacy` | https://web.archive.org/web/*/http://crow.aqrs.jp/reference/all/ |
+| `UKG-01-22` | `UKG-01` | FMO / Mutex 仕様 | https://ukatech.shillest.net/ukadoc-spec/spec_fmo_mutex.html | `primary` | `active` | - |
+| `UKG-01-23` | `UKG-01` | PLUGIN/2.0 & PLUGIN Event 仕様 | https://ukatech.shillest.net/ukadoc-spec/spec_plugin.html | `primary` | `active` | - |
+| `UKG-01-24` | `UKG-01` | HEADLINE/2.0 仕様 | https://ukatech.shillest.net/ukadoc-spec/spec_headline.html | `primary` | `active` | - |
+| `UKG-01-25` | `UKG-01` | トランスレータ（MAKOTO）仕様 | https://ukatech.shillest.net/ukadoc-spec/manual_translator.html | `primary` | `active` | - |
+| `UKG-01-26` | `UKG-01` | SHIORI Event（外部）& Web 関連仕様 | https://ukatech.shillest.net/ukadoc-spec/list_shiori_event_ex.html | `primary` | `active` | - |
+| `UKG-01-27` | `UKG-01` | 配布パッケージ・シェル・着せ替え制作ガイド | https://ukatech.shillest.net/ukadoc-spec/dev_nar.html | `primary` | `active` | - |
 | `UKG-02-01` | `UKG-02` | SSP（ばぐとら研究所） | https://ssp.shillest.net/ | `primary` | `active` | - |
 | `UKG-02-02` | `UKG-02` | ninix-kagari | https://github.com/Tatakinov/ninix-kagari | `primary` | `maintenance` | - |
 | `UKG-02-03` | `UKG-02` | ninixw | https://github.com/Tatakinov/ninixw | `primary` | `active` | - |
@@ -81,7 +89,8 @@ aliases:
 | `UKG-02-06` | `UKG-02` | `nanai-android-mascot` (`nam`) | [UKG-08 Spec Reference Map](nam-and-nanai-ghost-spec-reference-map.md) | `primary` | `active` | - |
 | `UKG-02-07` | `UKG-02` | MATERIA（うさださくら） | https://usada.sakura.vg/ | `archive` | `legacy` | https://web.archive.org/web/*/https://usada.sakura.vg/ |
 | `UKG-02-08` | `UKG-02` | C.R.O.W. (`crow`) | http://crow.aqrs.jp/ | `archive` | `legacy` | https://web.archive.org/web/*/http://crow.aqrs.jp/ |
-| `UKG-02-09` | `UKG-02` | 偽林檎（NiseRingo） | http://www.ps.sakura.ne.jp/~phonohawk/ | `archive` | `unverified` | https://web.archive.org/web/*/http://www.ps.sakura.ne.jp/~phonohawk/ |
+| `UKG-02-09` | `UKG-02` | 偽林檎（NiseRingo） | http://www.ps.sakura.ne.jp/~phonohawk/ | `archive` | `dead-archived` | https://web.archive.org/web/*/http://www.ps.sakura.ne.jp/~phonohawk/ |
+| `UKG-02-10` | `UKG-02` | Utatane（転寝） | https://github.com/opera7133/Utatane | `primary` | `active` | https://dl.wmsci.com/utatane/ |
 | `UKG-03-01` | `UKG-03` | YAYA (`yaya-shiori` / `yaya-docs`) | https://yaya-shiori.github.io/yaya-docs/ | `primary` | `active` | https://github.com/YAYA-shiori/yaya-shiori |
 | `UKG-03-02` | `UKG-03` | YAYA システム辞書 (`yaya-dic`) | https://github.com/YAYA-shiori/yaya-dic | `primary` | `active` | - |
 | `UKG-03-03` | `UKG-03` | 里々 (`satoriya-shiori` / `satori-docs`) | https://ukatech.shillest.net/satori-docs/ | `primary` | `active` | https://github.com/ukatech/satoriya-shiori |
@@ -92,12 +101,16 @@ aliases:
 | `UKG-03-08` | `UKG-03` | 湊 (`minato`) | https://github.com/mizuki-yura/minato | `primary` | `active` | - |
 | `UKG-03-09` | `UKG-03` | YAYA Fundamentals (English) | https://github.com/Zichqec/YAYA_Fundamentals | `secondary` | `active` | - |
 | `UKG-04-01` | `UKG-04` | SAORI/1.0 & SAORI over DirectSSTP | https://ukatech.shillest.net/ukadoc-spec/spec_saori_ex.html | `primary` | `active` | - |
-| `UKG-04-02` | `UKG-04` | トランスレータ（MAKOTO）仕様 | https://ukatech.shillest.net/ukadoc-spec/ | `primary` | `active` | - |
-| `UKG-04-03` | `UKG-04` | PLUGIN/2.0 仕様 | https://ukatech.shillest.net/ukadoc-spec/ | `primary` | `active` | - |
+| `UKG-04-02` | `UKG-04` | トランスレータ（MAKOTO）仕様 | https://ukatech.shillest.net/ukadoc-spec/manual_translator.html | `primary` | `active` | - |
+| `UKG-04-03` | `UKG-04` | PLUGIN/2.0 仕様 | https://ukatech.shillest.net/ukadoc-spec/spec_plugin.html | `primary` | `active` | - |
 | `UKG-04-04` | `UKG-04` | `surfaces.txt` (SERIKO / MAYUNA) | https://ukatech.shillest.net/ukadoc-spec/descript_shell_surfaces.html | `primary` | `active` | - |
 | `UKG-04-05` | `UKG-04` | シェル `descript.txt` | https://ukatech.shillest.net/ukadoc-spec/descript_shell.html | `primary` | `active` | - |
 | `UKG-04-06` | `UKG-04` | バルーン `descript.txt` | https://ukatech.shillest.net/ukadoc-spec/descript_balloon.html | `primary` | `active` | - |
 | `UKG-04-07` | `UKG-04` | BALLOON TOWN | https://ghosttown.mikage.jp/balloontown.html | `secondary` | `active` | https://web.archive.org/web/*/https://ghosttown.mikage.jp/balloontown.html |
+| `UKG-04-08` | `UKG-04` | `csaori` (`ukatech/csaori`) | https://github.com/ukatech/csaori | `primary` | `active` | - |
+| `UKG-04-09` | `UKG-04` | `ssu`（里々標準同梱 SAORI） | https://ukatech.shillest.net/satori-docs/ | `primary` | `active` | https://github.com/ukatech/satoriya-shiori |
+| `UKG-04-10` | `UKG-04` | `ukadonyu`（うかどんゅう） | https://github.com/nikolat/ukadonyu | `primary` | `active` | - |
+| `UKG-04-11` | `UKG-04` | `freeshell Wiki*` | https://wikiwiki.jp/feeshell/ | `secondary` | `active` | https://web.archive.org/web/*/https://wikiwiki.jp/feeshell/ |
 | `UKG-05-01` | `UKG-05` | さとりすと2 (`Satolist2`) | https://github.com/kanadelab/Satolist2 | `primary` | `active` | https://nanachi.sakura.ne.jp/satolist.html |
 | `UKG-05-02` | `UKG-05` | 幸水 (`kosui`) | https://ukatech.shillest.net/kawari-docs/ | `primary` | `active` | https://github.com/ukatech/kawari |
 | `UKG-05-03` | `UKG-05` | 里々内蔵 Lint (`satori.dll` Mc206-1+) | https://ukatech.shillest.net/satori-docs/ | `primary` | `active` | https://github.com/ukatech/satoriya-shiori |
@@ -105,6 +118,9 @@ aliases:
 | `UKG-05-05` | `UKG-05` | `ukagaka-satori-helper` | https://github.com/earlduant/ukagaka-satori-helper | `secondary` | `active` | - |
 | `UKG-05-06` | `UKG-05` | `ukagaka-doc` MCP サーバー | https://ssp.shillest.net/ukadoc/mcp | `primary` | `active` | - |
 | `UKG-05-07` | `UKG-05` | 伺か開発情報検索 | https://ukadev.shillest.net/ | `primary` | `active` | - |
+| `UKG-05-08` | `UKG-05` | Tama / `tamacs` (`YAYA-shiori/tama`) | https://github.com/YAYA-shiori/tama | `primary` | `active` | - |
+| `UKG-05-09` | `UKG-05` | 紺野ややめ (`YAYA-shiori/konnoyayame`) | https://github.com/YAYA-shiori/konnoyayame | `primary` | `active` | - |
+| `UKG-05-10` | `UKG-05` | ポストと狛犬 (`ukatech/POST_and_KOMAINU_V2`) | https://github.com/ukatech/POST_and_KOMAINU_V2 | `primary` | `active` | - |
 | `UKG-06-01` | `UKG-06` | 独立伺か研究施設 ばぐとら研究所 | https://ssp.shillest.net/ | `primary` | `active` | - |
 | `UKG-06-02` | `UKG-06` | ゴーストキャプターさくら | http://buynowforsale.shillest.net/ghosts/ | `secondary` | `active` | - |
 | `UKG-06-03` | `UKG-06` | うかフィード (`feed.ukagaka.net`) | https://feed.ukagaka.net/ | `secondary` | `active` | - |
@@ -114,6 +130,8 @@ aliases:
 | `UKG-06-07` | `UKG-06` | Ukagaka Dream Team | https://ukagakadreamteam.com/ | `secondary` | `active` | https://github.com/Ukagaka-Dream-Team |
 | `UKG-06-08` | `UKG-06` | Shillest Net（親ハブ） | https://shillest.net/ | `primary` | `active` | - |
 | `UKG-06-09` | `UKG-06` | うかどん（Ukadon） | https://ukadon.shillest.net/ | `primary` | `active` | - |
+| `UKG-06-10` | `UKG-06` | うかぼーど 伺かリンク集 | https://scrapbox.io/uka-board/ | `secondary` | `active` | - |
+| `UKG-06-11` | `UKG-06` | 伺か・伺的 Advent Calendar | https://adventar.org/calendars?query=%E4%BC%BA%E3%81%8B | `secondary` | `active` | - |
 | `UKG-07-01` | `UKG-07` | 伺かwiki (`atwiki`) | https://w.atwiki.jp/ukagakawiki/ | `archive` | `legacy` | https://web.archive.org/web/*/https://w.atwiki.jp/ukagakawiki/ |
 | `UKG-07-02` | `UKG-07` | Disc-2 | http://disc2.s56.xrea.com/ | `archive` | `dead-archived` | https://web.archive.org/web/*/http://disc2.s56.xrea.com/ |
 | `UKG-07-03` | `UKG-07` | うさださくら（本家アーカイブ） | https://usada.sakura.vg/ | `archive` | `legacy` | https://web.archive.org/web/*/https://usada.sakura.vg/ |
@@ -121,11 +139,11 @@ aliases:
 
 ## Audit Queue (Next Maintenance Pass)
 
-- `UKG-02-09`（偽林檎 / NiseRingo）: 本家サイトの現在疎通と Wayback 特定スナップショット確認。
-- 拡張予定カテゴリ:
-  - 主要 SAORI 個別目録（`ssu`・音声・OS 情報・ネットワーク系など）の増補。
-  - 日本語圏の代表的ゴースト制作入門記事・アドベントカレンダー良記事の精選追加。
-  - 歴史的 SHIORI（AYA / 美耳 `misaka` / 文など）のアーカイブ記録追加。
+- 完了済み（2026-12-28）: `UKG-02-09`（偽林檎 / NiseRingo）の DNS 消失確認と `dead-archived` 確定、UKADOC 個別プロトコル URL 補完（FMO / PLUGIN / HEADLINE / MAKOTO / DLL）、`Utatane`・`csaori`・`ssu`・`ukadonyu`・`freeshell Wiki*`・`Tama/tamacs`・代表テンプレート（紺野ややめ / ポストと狛犬）・うかぼーど・伺かアドベントカレンダーの登録。
+- 今後の拡張予定カテゴリ:
+  - 音声・OS 連携など追加の定番個別 SAORI（配布元の一次疎通確認付き）の増補。
+  - 華和梨・新世代 SHIORI（Pasta / 蒼空 / 湊）のテンプレートゴーストおよび日本語チュートリアルの精選追加。
+  - シェル座標確認・当たり判定補助・`.nar` パッケージング系 GUI ツールの一次確認と目録化。
 
 ## Related Notes
 

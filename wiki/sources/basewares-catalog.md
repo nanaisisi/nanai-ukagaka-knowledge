@@ -1,7 +1,7 @@
 ---
 title: "UKG-02: Basewares Catalog"
 type: source-summary
-description: "SSP を筆頭に、Linux 向け ninix 系・Web 向け Ikagaka・自作クロスプラットフォーム実装 nam・歴史的ベースウェア（MATERIA / C.R.O.W. / 偽林檎）の目録。"
+description: "SSP を筆頭に、Linux 向け ninix 系・macOS 向け Utatane・Web 向け Ikagaka・自作クロスプラットフォーム実装 nam・歴史的ベースウェア（MATERIA / C.R.O.W. / 偽林檎）の目録。"
 created: "2026-12-28"
 updated: "2026-12-28"
 tags:
@@ -12,12 +12,16 @@ status: stable
 sources:
   - id: initial-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
+  - id: gap-fill-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
-  at: "2026-12-28T08:15:00Z"
+  at: "2026-12-28T10:20:00Z"
 x-kc-complements:
   - "/wiki/entities/ukatech-and-ssp-ecosystem.md"
+  - "/wiki/entities/cross-platform-baseware-projects.md"
   - "/wiki/concepts/ukagaka-architecture-layers.md"
+  - "/wiki/concepts/ukagaka-cross-baseware-compatibility-pitfalls.md"
   - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
 aliases:
   - "UKG-02"
@@ -38,6 +42,7 @@ aliases:
 | `UKG-02-04` | **Ikagaka** (`Ikagaka.js`) | Web Browser / Electron | https://github.com/Ikagaka | `primary` | `maintenance` | https://ikagaka.github.io/Ikagaka.demo/ | JavaScript/Web 技術で伺か互換環境を再現するオープンソースプロジェクト群。 |
 | `UKG-02-05` | **Cuttlebone** | Web Browser (DOM / Canvas) | https://github.com/Ikagaka/cuttlebone | `primary` | `maintenance` | - | Ikagaka エコシステムで利用されるシェル＆バルーン描画エンジンライブラリ。 |
 | `UKG-02-06` | **nanai-android-mascot (`nam`)** | Android / Windows (Rust + Tauri v2 + WASM) | -（関連プロジェクト参照: [UKG-08](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)） | `primary` | `active` | - | SSP 互換ファーストを掲げ、静的リンク SHIORI・アウトオブプロセス DLL プロキシ・Canvas 2D でモバイル/デスクトップ両対応を目指す実装。 |
+| `UKG-02-10` | **Utatane（転寝）** | macOS 14+ (Apple Silicon / Intel) | https://github.com/opera7133/Utatane | `primary` | `active` | https://dl.wmsci.com/utatane/ | macOS 向けのオープンソース互換ベースウェア。`.nar` 読み込み、SSTP、RSS/HEADLINE、ネイティブ SAORI 互換（`mciaudior` 等）を実装。 |
 
 ## 2. Historical & Legacy Basewares
 
@@ -45,7 +50,7 @@ aliases:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `UKG-02-07` | **MATERIA**（うさださくら） | 初期本家 / Windows | https://usada.sakura.vg/ | `archive` | `legacy` | https://web.archive.org/web/*/https://usada.sakura.vg/ | 「任意（何か）」〜「伺か」文化の原点となった公式本家ベースウェア。開発終了済み。 |
 | `UKG-02-08` | **C.R.O.W.** (`crow`) | 2000 年代 / Windows | http://crow.aqrs.jp/ | `archive` | `legacy` | https://web.archive.org/web/*/http://crow.aqrs.jp/ | 軽量な Windows 向け互換ベースウェア。現在は開発終了だが仕様リファレンスが歴史資料として残る。 |
-| `UKG-02-09` | **偽林檎（NiseRingo）** | Mac OS X (Classic/初期 OS X) | http://www.ps.sakura.ne.jp/~phonohawk/ | `archive` | `unverified` | https://web.archive.org/web/*/http://www.ps.sakura.ne.jp/~phonohawk/ | macOS 向けの代表的な歴史的オープンソースベースウェア。現行 macOS 環境では動作困難。 |
+| `UKG-02-09` | **偽林檎（NiseRingo）** | Mac OS X (Classic/初期 OS X) | http://www.ps.sakura.ne.jp/~phonohawk/ | `archive` | `dead-archived` | https://web.archive.org/web/*/http://www.ps.sakura.ne.jp/~phonohawk/ | macOS 向けの代表的な歴史的オープンソースベースウェア。本家ドメインは DNS 消失確認済み（2026-12-28）。 |
 
 ## Compatibility & Selection Notes
 
@@ -55,6 +60,8 @@ aliases:
 ## Related Notes
 
 - [UKG-01: UKADOC & ukatech Specifications](ukadoc-and-ukatech-specifications.md)
+- [Cross-Baseware Compatibility Pitfalls](../concepts/ukagaka-cross-baseware-compatibility-pitfalls.md)
 - [ukatech & SSP Ecosystem](../entities/ukatech-and-ssp-ecosystem.md)
+- [Cross-Platform Baseware Projects](../entities/cross-platform-baseware-projects.md)
 - [Master Resource Catalog](../synthesis/master-resource-catalog.md)
 - [nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)

@@ -16,13 +16,16 @@ sources:
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
   - id: shillest-ukaben-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-shillest-and-ukaben-survey.md"
+  - id: gap-fill-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
-  at: "2026-12-28T08:15:00Z"
+  at: "2026-12-28T10:20:00Z"
 x-kc-complements:
   - "/wiki/entities/ukatech-and-ssp-ecosystem.md"
   - "/wiki/entities/ukagaka-dream-team.md"
   - "/wiki/concepts/ukagaka-taxonomy-and-catalog-schema.md"
+  - "/wiki/concepts/ukagaka-distribution-and-community-conventions.md"
 aliases:
   - "UKG-06"
   - "UKG-07"
@@ -46,6 +49,8 @@ aliases:
 | `UKG-06-07` | **Ukagaka Dream Team** | 英語圏コミュニティ・翻訳 | https://ukagakadreamteam.com/ | `secondary` | `active` | https://github.com/Ukagaka-Dream-Team | 英語圏の伺かポータル。UKADOC 英訳・YAYA 教材・海外向け配布資源を整備。 |
 | `UKG-06-08` | **Shillest Net（親ハブ）** | インフラ・サービス一覧 | https://shillest.net/ | `primary` | `active` | - | C.Ponapalt 氏運営サーバーの親ハブ。ばぐとら研究所・うかどん・うかべん・伺か開発情報検索等を束ねる。 |
 | `UKG-06-09` | **うかどん（Ukadon）** | コミュニティ SNS (Mastodon) | https://ukadon.shillest.net/ | `primary` | `active` | - | 伺か向け Fediverse / Mastodon インスタンス。`#ukagaka` 交流やゴースト連携プラグインの拠点。 |
+| `UKG-06-10` | **うかぼーど 伺かリンク集** | 総合リンク集・Tips ハブ | https://scrapbox.io/uka-board/ | `secondary` | `active` | - | Cosense（旧 Scrapbox）上で運用される伺か総合リンク集。SHIORI 別 Tips・制作情報・イベント情報を網羅。 |
+| `UKG-06-11` | **伺か・伺的 Advent Calendar** | 年次リレー技術・創作記事企画 | https://adventar.org/calendars?query=%E4%BC%BA%E3%81%8B | `secondary` | `active` | - | 例年 12 月に Adventar 上で開催される恒例企画。最新の開発ノウハウ・仕様解説・制作記の集積源。 |
 
 ## 2. `UKG-07`: Historical Sites, Past Logs & Disappeared Archives
 
@@ -73,6 +78,7 @@ aliases:
 ## Related Notes
 
 - [Ukagaka Taxonomy & Catalog Schema](../concepts/ukagaka-taxonomy-and-catalog-schema.md)
+- [Distribution & Community Conventions](../concepts/ukagaka-distribution-and-community-conventions.md)
 - [ukatech & SSP Ecosystem](../entities/ukatech-and-ssp-ecosystem.md)
 - [Ukagaka Dream Team](../entities/ukagaka-dream-team.md)
 - [Master Resource Catalog](../synthesis/master-resource-catalog.md)

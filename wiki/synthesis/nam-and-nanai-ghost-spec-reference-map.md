@@ -14,11 +14,15 @@ status: stable
 sources:
   - id: initial-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
+  - id: gap-fill-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
-  at: "2026-12-28T08:15:00Z"
+  at: "2026-12-28T10:30:00Z"
 x-kc-complements:
   - "/wiki/concepts/ukagaka-architecture-layers.md"
+  - "/wiki/concepts/ukagaka-cross-baseware-compatibility-pitfalls.md"
+  - "/wiki/concepts/ukagaka-distribution-and-community-conventions.md"
   - "/wiki/sources/ukadoc-and-ukatech-specifications.md"
   - "/wiki/sources/basewares-catalog.md"
   - "/wiki/sources/shiori-engines-catalog.md"
@@ -42,7 +46,7 @@ aliases:
 | **Sakura Script Parser & State Machine** | `UKG-01-06`, `UKG-01-12` | `\0`/`\1`/`\p[n]` スコープ切替、`\s[n]`、`\_q`、`\q[...]`、`\![...]`、`\w`、`\_w`、`%property[...]` のエスケープと解釈順序。 |
 | **Shell Rendering (`surfaces.txt` / SERIKO / MAYUNA)** | `UKG-01-15`, `UKG-01-16`, `UKG-04-04`, `UKG-04-05` | 32bit RGBA PNG・PNA マスク・左上ピクセルクロマキーの透過合成、`element` 重畳、`animation*.interval`、`bindgroup` 着せ替え、`collision` / `collisionex`、`point.basepos` 基準配置。 |
 | **Balloon & Window Layout** | `UKG-01-17`, `UKG-04-06` | `work_area` 基準配置、バルーンのテキスト矩形・選択肢描画・クランプ、HiDPI スケーリング、シェルとの相対オフセット追従。 |
-| **SAORI / MAKOTO / SSTP / Archive** | `UKG-01-10`, `UKG-01-11`, `UKG-01-18`, `UKG-01-19`, `UKG-04-01`–`UKG-04-03` | `internal_*` 互換 SAORI、SSTP 受信と未解釈タグ通知、`.nar` 展開・`install.txt`・`updates2.dau` 差分更新。 |
+| **SAORI / MAKOTO / FMO / SSTP / Archive** | `UKG-01-10`, `UKG-01-11`, `UKG-01-18`, `UKG-01-19`, `UKG-01-22`–`UKG-01-25`, `UKG-04-01`–`UKG-04-03`, `UKG-04-08`, `UKG-04-09` | `internal_*` / `ssu` 互換 SAORI、FMO/Mutex・SSTP 受信と未解釈タグ通知、PLUGIN/HEADLINE/MAKOTO 拡張境界、`.nar` 展開・`install.txt`・`updates2.dau` 差分更新。 |
 
 ## 2. Ghost & Shell Authoring Track (`nanai-ghost` Perspective)
 
@@ -64,8 +68,11 @@ SSP と `nam` の双方で無改変動作させるゴースト・シェル資産
 ## Related Notes
 
 - [Ukagaka Architecture Layers](../concepts/ukagaka-architecture-layers.md)
+- [Cross-Baseware Compatibility Pitfalls](../concepts/ukagaka-cross-baseware-compatibility-pitfalls.md)
+- [Distribution & Community Conventions](../concepts/ukagaka-distribution-and-community-conventions.md)
 - [UKG-01: UKADOC & ukatech Specifications](../sources/ukadoc-and-ukatech-specifications.md)
 - [UKG-02: Basewares Catalog](../sources/basewares-catalog.md)
 - [UKG-03: SHIORI Engines Catalog](../sources/shiori-engines-catalog.md)
 - [UKG-05: Dev Tools & AI Workflows Catalog](../sources/dev-tools-and-ai-workflows-catalog.md)
+- [Cross-Platform Baseware Projects](../entities/cross-platform-baseware-projects.md)
 - [Master Resource Catalog](master-resource-catalog.md)

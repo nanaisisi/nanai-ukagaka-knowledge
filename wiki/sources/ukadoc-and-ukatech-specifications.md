@@ -13,12 +13,16 @@ status: stable
 sources:
   - id: initial-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
+  - id: gap-fill-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
-  at: "2026-12-28T08:15:00Z"
+  at: "2026-12-28T10:20:00Z"
 x-kc-complements:
   - "/wiki/entities/ukatech-and-ssp-ecosystem.md"
   - "/wiki/concepts/ukagaka-architecture-layers.md"
+  - "/wiki/concepts/ukagaka-cross-baseware-compatibility-pitfalls.md"
+  - "/wiki/concepts/ukagaka-distribution-and-community-conventions.md"
   - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
 aliases:
   - "UKG-01"
@@ -50,7 +54,12 @@ aliases:
 | `UKG-01-10` | SAORI/1.0 & SAORI over DirectSSTP | https://ukatech.shillest.net/ukadoc-spec/spec_saori_ex.html | `primary` | `active` | SAORI プロトコル、Universal/Basic 区分、SSP 内蔵モジュール（`internal_*`）仕様。 |
 | `UKG-01-11` | SSTP / DirectSSTP 仕様 | https://ukatech.shillest.net/ukadoc-spec/spec_sstp.html | `primary` | `active` | 外部アプリ連携用のソケット/DirectSSTP プロトコル仕様（既定ポート 9801 等）。 |
 | `UKG-01-12` | プロパティシステム | https://ukatech.shillest.net/ukadoc-spec/list_propertysystem.html | `primary` | `active` | `%property[...]`、`uuid`、ベースウェア状態参照のためのプロパティ一覧。 |
-| `UKG-01-13` | DLL 共通仕様・MAKOTO・PLUGIN/2.0 | https://ukatech.shillest.net/ukadoc-spec/ | `primary` | `active` | DLL の `load`/`unload`/`request` 共通メモリ契約、トランスレータ（MAKOTO）、PLUGIN/2.0 規格（トップ目次より参照）。 |
+| `UKG-01-13` | DLL 共通仕様 | https://ukatech.shillest.net/ukadoc-spec/spec_dll.html | `primary` | `active` | SHIORI/SAORI/PLUGIN 等 DLL の `load`/`unload`/`request` 共通メモリ契約（GlobalAlloc / HGLOBAL）。 |
+| `UKG-01-22` | FMO / Mutex 仕様 | https://ukatech.shillest.net/ukadoc-spec/spec_fmo_mutex.html | `primary` | `active` | File Mapping Object による起動中ゴースト公開と SSTP/外部ツール連携、排他制御（Mutex）規約。 |
+| `UKG-01-23` | PLUGIN/2.0 & PLUGIN Event | https://ukatech.shillest.net/ukadoc-spec/spec_plugin.html | `primary` | `active` | ベースウェア常駐拡張規格とイベント一覧（`list_plugin_event.html` / `descript_plugin.html` 併設）。 |
+| `UKG-01-24` | HEADLINE/2.0 仕様 | https://ukatech.shillest.net/ukadoc-spec/spec_headline.html | `primary` | `active` | RSS・ヘッドラインセンサの取得/解析モジュール仕様と `descript.txt` 規約。 |
+| `UKG-01-25` | トランスレータ（MAKOTO）仕様 | https://ukatech.shillest.net/ukadoc-spec/manual_translator.html | `primary` | `active` | SHIORI 応答スクリプトや文字列を直前変換するフィルタモジュール（`makoto.dll`）の配置と挙動。 |
+| `UKG-01-26` | SHIORI Event（外部）& Web 関連仕様 | https://ukatech.shillest.net/ukadoc-spec/list_shiori_event_ex.html | `primary` | `active` | 外部連携・通信イベントおよび Web 関連仕様（`spec_web.html`）。 |
 
 ## 3. Configuration, Shell, Balloon & Distribution Formats (`ukadoc-spec`)
 
@@ -61,7 +70,8 @@ aliases:
 | `UKG-01-16` | シェル `surfaces.txt` (SERIKO / MAYUNA) | https://ukatech.shillest.net/ukadoc-spec/descript_shell_surfaces.html | `primary` | `active` | サーフェス合成（`element`）、SERIKO アニメーション、当たり判定（`collision` / `collisionex`）、`point.basepos`、着せ替え。 |
 | `UKG-01-17` | バルーン `descript.txt` | https://ukatech.shillest.net/ukadoc-spec/descript_balloon.html | `primary` | `active` | テキスト描画矩形、フォント、文字色、選択肢マーカ、アンカー描画等の定義。 |
 | `UKG-01-18` | `install.txt`・除外/削除ファイル | https://ukatech.shillest.net/ukadoc-spec/descript_install.html | `primary` | `active` | `.nar` インストール設定、`install.txt`、`.narignore`、`.updateignore`、`delete.txt`。 |
-| `UKG-01-19` | ネットワーク更新（`updates2.dau`） | https://ukatech.shillest.net/ukadoc-spec/dev_update.html | `primary` | `active` | `homeurl`、更新マニフェスト形式、MD5/ファイル差分更新の手順と制約。 |
+| `UKG-01-19` | ネットワーク更新（`updates2.dau`） | https://ukatech.shillest.net/ukadoc-spec/dev_update.html | `primary` | `active` | `homeurl`、更新定義ファイル（`spec_update_file.html`）、MD5/ファイル差分更新の手順と制約。 |
+| `UKG-01-27` | 配布パッケージ・シェル・着せ替え制作ガイド | https://ukatech.shillest.net/ukadoc-spec/dev_nar.html | `primary` | `active` | `.nar` 配布作成（`dev_nar.html`）、シェル制作（`dev_shell.html` / `descript_shell_surfacetable.html`）、着せ替え（`dev_bind.html`）。 |
 
 ## 4. Historical Baseline Specification Reference
 
@@ -73,6 +83,8 @@ aliases:
 ## Related Notes
 
 - [Ukagaka Architecture Layers](../concepts/ukagaka-architecture-layers.md)
+- [Cross-Baseware Compatibility Pitfalls](../concepts/ukagaka-cross-baseware-compatibility-pitfalls.md)
+- [Distribution & Community Conventions](../concepts/ukagaka-distribution-and-community-conventions.md)
 - [ukatech & SSP Ecosystem](../entities/ukatech-and-ssp-ecosystem.md)
 - [Master Resource Catalog](../synthesis/master-resource-catalog.md)
 - [nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)

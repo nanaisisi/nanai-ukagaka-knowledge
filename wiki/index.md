@@ -6,6 +6,8 @@ Compiled knowledge directory for this OKF v0.3 bundle (see [Master Index](../ind
 
 - [Ukagaka Taxonomy & Catalog Schema](concepts/ukagaka-taxonomy-and-catalog-schema.md)
 - [Ukagaka Architecture Layers](concepts/ukagaka-architecture-layers.md)
+- [Ukagaka Cross-Baseware Compatibility Pitfalls](concepts/ukagaka-cross-baseware-compatibility-pitfalls.md)
+- [Ukagaka Distribution & Community Conventions](concepts/ukagaka-distribution-and-community-conventions.md)
 
 ## Domain Resource Catalogs (`wiki/sources/`)
 
@@ -21,6 +23,8 @@ Compiled knowledge directory for this OKF v0.3 bundle (see [Master Index](../ind
 
 - [Ukagaka Tech Team (ukatech) & SSP Ecosystem](entities/ukatech-and-ssp-ecosystem.md)
 - [Ukagaka Dream Team](entities/ukagaka-dream-team.md)
+- [YAYA SHIORI Project (YAYA-shiori)](entities/yaya-shiori-project.md)
+- [Cross-Platform Baseware Projects (ninix, Ikagaka, Utatane, nam)](entities/cross-platform-baseware-projects.md)
 
 ## Syntheses (`wiki/synthesis/`)
 

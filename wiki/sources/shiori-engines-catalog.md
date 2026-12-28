@@ -15,12 +15,15 @@ status: stable
 sources:
   - id: initial-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
+  - id: gap-fill-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
-  at: "2026-12-28T08:15:00Z"
+  at: "2026-12-28T10:20:00Z"
 x-kc-complements:
   - "/wiki/sources/dev-tools-and-ai-workflows-catalog.md"
   - "/wiki/entities/ukatech-and-ssp-ecosystem.md"
+  - "/wiki/entities/yaya-shiori-project.md"
   - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
 aliases:
   - "UKG-03"
@@ -60,7 +63,17 @@ SHIORI（栞）はベースウェアから受け取ったイベントに対し�
 - **YAYA (`yaya-docs`)** と **華和梨 (`kawari-docs`)** は AI・ツール向けに `llms.txt` や生 Markdown 参照導線を整備している。
 - **里々 (`satori-docs`)** は `ukatech/satori-docs` に Markdown ソースが公開されており、また **`ukagaka-doc` MCP (`UKG-01-04`)** を通じて `yaya_docs` / `satori_docs` / `kawari_docs` / `aosora_wiki` / `minato_docs` / `pasta_docs` を横断検索できる。
 
-## 5. Practical Selection Matrix
+## 5. Historical SHIORI Lineage (Reference Context)
+
+既存ゴーストの保守や互換ベースウェア実装時に遭遇する歴史的 SHIORI 系譜の概要を整理する（新規制作では上記 1・2 節の現行保守系を選択すること）。
+
+| Historical Engine | Era / Origin | Successor / Compatibility Notes |
+| :--- | :--- | :--- |
+| **文（AYA Ver.5）** | 初期〜2000 年代の代表的汎用スクリプト SHIORI | 開発終了後、**YAYA（Yet Another AYA / `UKG-03-01`）**が後方互換と機能拡張を継承。詳細は [YAYA SHIORI Project](../entities/yaya-shiori-project.md) を参照。 |
+| **美坂（Misaka）** | 初期本家 MATERIA 作者系譜の SHIORI | クローズドソースであったため、初期の非 Windows ベースウェア（`ninix-aya` / `Ikagaka` 等）で互換再現の課題となった歴史的処理系。 |
+| **華和梨 Phase 7 / Phase 8** | 2000 年代の華和梨旧系列 | 現行の **華和梨 Phase 9（`UKG-03-05`）**が Phase 8 互換および 9.3.1+ で Phase 7 互換（`kawari.ini`）を提供し、段階的移行が可能。 |
+
+## 6. Practical Selection Matrix
 
 | Use Case | Recommended SHIORI | Rationale |
 | :--- | :--- | :--- |
@@ -73,5 +86,6 @@ SHIORI（栞）はベースウェアから受け取ったイベントに対し�
 
 - [UKG-01: UKADOC & ukatech Specifications](ukadoc-and-ukatech-specifications.md)
 - [UKG-05: Dev Tools & AI Workflows Catalog](dev-tools-and-ai-workflows-catalog.md)
+- [YAYA SHIORI Project](../entities/yaya-shiori-project.md)
 - [Master Resource Catalog](../synthesis/master-resource-catalog.md)
 - [nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)
