@@ -2,6 +2,7 @@
 
 ## 2026-12-29
 
+- **governance / license**: Changed repository base license back from CC0 1.0 to **CC BY 4.0** (canonical legal code in `LICENSE`), added `NOTICE.md` with upstream attributions (`UKADOC project` CC BY 4.0, SSP freeware by C.Ponapalt / DOIchan!, Emily/Phase4.5 Project CC BY-NC 4.0 for SSP help illustrations, and SHIORI BSD/Unlicense notices) and strict third-party exclusion, and synced `README.md`, `CONTRIBUTING.md`, `index.md`, `wiki/sources/ukadoc-and-ukatech-specifications.md`, and `wiki/entities/ukatech-and-ssp-ecosystem.md`.
 - **update**: Recorded companion spec mirror repositories `doc-nam-spec` (`main`/`v0.2.2` + `dev`) and renamed unofficial SSP behavior notes repo `doc-ssp-inferred-spec` (formerly `doc-ssp-spec`) in `wiki/entities/nanai-android-mascot.md` and `wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md`.
 - **docs**: Added scope/coverage bias notice (weight toward maintainer's `nam` ecosystem repositories and era/survey-period coverage skew) to `README.md` and `purpose.md`.
 - **docs**: Documented Obsidian Vault usage (`Open folder as vault`, graph view, `.obsidian/` gitignore, and disabling Wikilinks when contributing) in `README.md` and `CONTRIBUTING.md`.

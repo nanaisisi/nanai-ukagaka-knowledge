@@ -3,7 +3,7 @@ title: "UKG-01: UKADOC & ukatech Specifications Catalog"
 type: source-summary
 description: "UKADOC Project、SSP ヘルプ、プロトコル仕様（SHIORI/SAORI/MAKOTO/PLUGIN/SSTP）、設定ファイル、metainfo-standard、MCP サーバーの一次仕様目録。"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 tags:
   - ukagaka/spec
   - ukagaka/ukadoc
@@ -39,7 +39,7 @@ aliases:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `UKG-01-01` | UKADOC Project（SSP 公式仕様書） | https://ssp.shillest.net/ukadoc/manual/index.html | `primary` | `active` | - | SSP 公式仕様書の正本トップ。プロトコル・タグ・イベント・設定ファイル全般を網羅。 |
 | `UKG-01-02` | UKADOC Spec (`ukatech` 版) | https://ukatech.shillest.net/ukadoc-spec/ | `primary` | `active` | https://github.com/ukatech/ukadoc-spec | `ukatech` が運用する UKADOC 仕様書サイトおよび Markdown ソースリポジトリ。 |
-| `UKG-01-03` | SSP ヘルプ（公式ユーザー・開発者ヘルプ） | https://ssp.shillest.net/ukadoc/ssphelp/ | `primary` | `active` | https://ukatech.shillest.net/ukadoc-ssp/ | SSP 本体の機能・設定・動作仕様・エラーコード等を解説する公式ヘルプ。 |
+| `UKG-01-03` | SSP ヘルプ（`ukadoc-ssp`） | https://ssp.shillest.net/ukadoc/ssphelp/ | `primary` | `active` | https://ukatech.shillest.net/ukadoc-ssp/ | SSP 本体の使い方・設定・機能・基本情報等を解説する公式ヘルプ（[ukatech/ukadoc-ssp](https://github.com/ukatech/ukadoc-ssp)）。 |
 | `UKG-01-04` | `ukagaka-doc` MCP サーバー | https://ssp.shillest.net/ukadoc/mcp | `primary` | `active` | - | UKADOC・SSP ヘルプ・YAYA/里々/華和梨/蒼空/湊/Pasta 各公式 docs を横断検索できる Streamable HTTP MCP。 |
 | `UKG-01-05` | `metainfo-standard` (`.ukagaka/`) | https://ukatech.shillest.net/metainfo-standard/ | `primary` | `active` | https://github.com/ukatech/metainfo-standard | Web アプリ・カタログ連携用にゴーストの基本情報やプレビューを `.ukagaka/` に記述する標準規格。 |
 
@@ -79,6 +79,12 @@ aliases:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `UKG-01-20` | MATERIA 仕様書（うさださくら） | https://usada.sakura.vg/contents/specification.html | `archive` | `legacy` | https://web.archive.org/web/*/https://usada.sakura.vg/contents/specification.html | 初期本家ベースウェア MATERIA 時代の原初仕様。歴史的経緯と初期互換性の背景理解に有用。 |
 | `UKG-01-21` | C.R.O.W. リファレンス | http://crow.aqrs.jp/reference/all/ | `archive` | `legacy` | https://web.archive.org/web/*/http://crow.aqrs.jp/reference/all/ | 旧世代互換ベースウェア C.R.O.W. のリファレンス。過去ゴースト解析時の差分把握に有用。 |
+
+## 5. License & Attribution Notes
+
+- **`ukadoc-spec` / `ukadoc-ssp`**: [クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.ja)（文書および `scripts/` 内のプログラムを含む）。利用時は原著作者のクレジットとして **UKADOC project** の名前またはサイトへのリンク（https://ukatech.shillest.net/ukadoc-spec/ / https://ukatech.shillest.net/ukadoc-ssp/）を示すこと。
+- **SSP 本体**: 著作権は **C.Ponapalt** および元開発者 **DOIchan!** に帰属する**フリーウェア**（詳細: [SSP の基本情報](https://github.com/ukatech/ukadoc-ssp/blob/main/about/ssp.md)）。二次配布（雑誌収録等）時は事前連絡推奨。
+- **SSP ヘルプ図版（エミリとテディ / シェル FA-X）**: 著作権は **Emily/Phase4.5 Project** に帰属し、[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja) のもとで利用されている（本文の CC BY 4.0 とは別条件）。
 
 ## Related Notes
 

@@ -56,7 +56,9 @@
 - **貢献ガイドライン・権利配慮ルール**: [CONTRIBUTING.md](CONTRIBUTING.md)
 - **更新履歴（監査ログ）**: [log.md](log.md)
 
-## ライセンスと第三者著作物・無ライセンス資料に関する注意
+## ライセンス・クレジット・第三者著作物に関する注意
 
-- **本リポジトリ独自の構成・目録メタデータ・要約文**: [LICENSE](LICENSE)（**CC0 1.0 Universal**）に基づき提供します。
+- **本リポジトリ独自の構成・目録メタデータ・要約文**: [クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.ja)（全文は [LICENSE](LICENSE)）のもとで提供します。
+- **一次仕様・上流ドキュメントのクレジット**:
+  - 本リポジトリで参照・目録化している UKADOC（[ukadoc-spec](https://ukatech.shillest.net/ukadoc-spec/) / [ukadoc-ssp](https://ukatech.shillest.net/ukadoc-ssp/)）は **UKADOC project** により [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) のもとで公開されています（SSP 本体およびヘルプ図版・各 SHIORI 公式文書の権利表記の詳細は [NOTICE.md](NOTICE.md) を参照）。
 - **リンク先・参照先の外部資料（第三者著作物）**: 本リポジトリのライセンスは**一切適用されません**。伺か界隈の資料には**無ライセンス（原則 All Rights Reserved）**や独自利用規約の作品が多く含まれるため、本リポジトリには外部本文・画像・スライド・辞書等の転載を含めず、書誌メタデータと URL のみを記録しています。各資料の利用時は必ず配布元・権利者の規約を確認してください。

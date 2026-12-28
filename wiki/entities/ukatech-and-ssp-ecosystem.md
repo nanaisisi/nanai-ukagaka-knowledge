@@ -3,7 +3,7 @@ title: "Ukagaka Tech Team (ukatech) & SSP Ecosystem"
 type: entity
 description: "現行の伺か技術標準・ベースウェア（SSP）・UKADOC 仕様書・主要 SHIORI 保守・AI 開発支援（MCP / ukagaka-developer）の中核を担う組織・プロジェクト群。"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 tags:
   - entity/organization
   - ukagaka/ssp
@@ -43,7 +43,7 @@ aliases:
 | うかどん（Ukadon） | https://ukadon.shillest.net/ | 伺かコミュニティ向け Mastodon インスタンス |
 | うかべん（伺的ソフトウェア勉強会） | https://study.shillest.net/ | 開発者向け勉強会の開催記録・スライド・音声アーカイブ |
 | `ukatech` GitHub Organization | https://github.com/ukatech | 仕様書・SHIORI・ツール群のオープンソース管理組織 |
-| UKADOC (`ukadoc-spec` / `ukadoc-ssp`) | https://ukatech.shillest.net/ukadoc-spec/ | 現行仕様書・SSP ヘルプ（GitHub Markdown 公開・`llms.txt` 対応） |
+| UKADOC (`ukadoc-spec` / `ukadoc-ssp`) | https://ukatech.shillest.net/ukadoc-spec/ / https://ukatech.shillest.net/ukadoc-ssp/ | 現行仕様書（`ukadoc-spec`）・SSP の使い方ヘルプ（`ukadoc-ssp`）。いずれも UKADOC project による **CC BY 4.0** 公開（`llms.txt` 対応） |
 | `ukagaka-doc` MCP | https://ssp.shillest.net/ukadoc/mcp | AI エージェントから一次仕様・各 SHIORI docs を横断検索するリモート MCP サーバー |
 | SSP 内蔵 MCP サーバー (`mcp.exe`) | https://ssp.shillest.net/ukadoc/ssphelp/other.html#ssp%E5%86%85%E8%94%B5%E3%81%AEmcp%E3%82%B5%E3%83%BC%E3%83%90 | SSP 同梱の `data\mcp.exe` 経由で AI クライアントから稼働中 SSP を制御する MCP 連携機能 |
 | ゴースト検索用リモート MCP | https://buynowforsale.shillest.net/ghosts/mcp | ゴーストキャプターさくら相当のゴースト検索を AI から利用するリモート MCP |
@@ -55,6 +55,12 @@ aliases:
 
 - **仕様の最終基準**: 本 Vault において仕様の解釈が競合した場合、`ukatech` / UKADOC の一次文書および最新 SSP の実挙動を最優先とする。
 - **機械可読性の向上**: `ukadoc-spec` の Markdown 化、`llms.txt` 提供、`ukagaka-doc` MCP、`metainfo-standard` の整備により、人間だけでなく自動化ツールや AI エージェントからも正確に参照しやすい構造へ進化している。
+
+## Rights & License Boundaries
+
+- **UKADOC（`ukadoc-spec` / `ukadoc-ssp`）**: 原著作者クレジットは **UKADOC project**（ライセンス: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)、文書と `scripts/` を含む）。
+- **SSP 本体**: 著作権は C.Ponapalt / DOIchan! に帰属する**フリーウェア**（[SSP の基本情報](https://github.com/ukatech/ukadoc-ssp/blob/main/about/ssp.md)）。
+- **SSP ヘルプ図版（エミリとテディ）**: 著作権は Emily/Phase4.5 Project（[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja)）。
 
 ## Related Notes
 
