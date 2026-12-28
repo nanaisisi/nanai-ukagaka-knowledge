@@ -15,6 +15,7 @@ Compiled knowledge directory for this OKF v0.3 bundle (see [Master Index](../ind
 - [UKG-04: Extensions & Visual Assets Catalog](sources/extensions-and-assets-catalog.md)
 - [UKG-05: Dev Tools, Templates & AI Workflows Catalog](sources/dev-tools-and-ai-workflows-catalog.md)
 - [UKG-06 & UKG-07: Portals, Community, Distribution & Historical Archives Catalog](sources/portals-community-and-archives-catalog.md)
+- [Ukaben (study.shillest.net) Complete Session Catalog (2006–2017)](sources/ukaben-complete-session-catalog.md)
 
 ## Entities (`wiki/entities/`)
 

@@ -29,6 +29,7 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | [Extensions & Visual Assets Catalog](wiki/sources/extensions-and-assets-catalog.md) | `UKG-04` | SAORI/1.0・MAKOTO・PLUGIN/2.0 の拡張規格と、シェル（SERIKO / MAYUNA / RGBA PNG）・バルーン仕様目録。 |
 | [Dev Tools & AI Workflows Catalog](wiki/sources/dev-tools-and-ai-workflows-catalog.md) | `UKG-05` | さとりすと2・`kosui`・里々内蔵 Lint・`ukagaka-developer`・`ukagaka-satori-helper`・MCP・伺か開発情報検索。 |
 | [Portals, Community & Historical Archives](wiki/sources/portals-community-and-archives-catalog.md) | `UKG-06` / `UKG-07` | Shillest Net・ばぐとら研究所・うかどん・うかべん・ゴーストキャプターさくら・うかフィード・ghost-log・GHOST TOWN・うかろだ。2nd・英語圏・消失アーカイブ。 |
+| [Ukaben Complete Session Catalog (2006–2017)](wiki/sources/ukaben-complete-session-catalog.md) | `UKG-07` | うかべん（`study.shillest.net`）全 19 回（大阪 #0〜#9・横浜 #1〜#9）＋`other/` の書誌メタデータ完全目録。 |
 
 ---
 
@@ -47,7 +48,7 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | :--- | :--- | :--- |
 | [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md) | `synthesis/catalog` | 全 66 エントリの横断一覧（安定 ID・一次/二次・死活・アーカイブ・次回監査キュー）。 |
 | [nam & nanai-ghost Spec Reference Map](wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md) | `UKG-08` | 互換ベースウェア実装（`nam`）とマルチベースウェア対応ゴースト制作（`nanai-ghost`）の仕様参照・検証マップ。 |
-| [Ukaben (study.shillest.net) Thematic Knowledge Hub](wiki/synthesis/ukaben-study-knowledge-hub.md) | `synthesis/hub` | うかべん（2007–2017）の講演資料群を 6 知識クラスタ × `UKG-01`〜`UKG-08` 逆引きへ再編成したハブ索引。 |
+| [Ukaben (study.shillest.net) Thematic Knowledge Hub](wiki/synthesis/ukaben-study-knowledge-hub.md) | `synthesis/hub` | うかべん全 19 回（2006–2017）の講演資料群を 6 知識クラスタ × `UKG-01`〜`UKG-08` 逆引きへ再編成したハブ索引。 |
 
 ---
 
@@ -59,4 +60,6 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | [Wiki Directory Index](wiki/index.md) | `meta/index` | Frontmatter-free OKF v0.3 §8 progressive-disclosure directory index. |
 | [Vault Schema & Compiler Protocol](GEMINI.md) | `meta/schema` | OKF v0.3 フロントマター・目録語彙・リンク不変条件。 |
 | [Vault Governance Rules](AGENTS.md) | `meta/governance` | 公開境界・編集不変条件・コミット規約。 |
+| [Contributing & Rights Guide](CONTRIBUTING.md) | `meta/governance` | 著作権・無ライセンス資料の扱い・転載禁止・追加手順。 |
+| [License & Third-Party Rights Notice](LICENSE) | `meta/legal` | 独自記述部分 CC BY 4.0 と外部/無ライセンス資料除外条項。 |
 | [Vault Activity Log](log.md) | `meta/audit` | Chronological audit log of repository operations. |

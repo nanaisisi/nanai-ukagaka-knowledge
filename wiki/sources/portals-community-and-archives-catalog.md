@@ -58,8 +58,9 @@ aliases:
 
 ### Notable External References for Ukaben (`UKG-07-04`)
 
-- テーマ別知識ハブ索引（6 クラスタ × 開催回 × `UKG-01`〜`UKG-08` 逆引き）: [Ukaben (study.shillest.net) Thematic Knowledge Hub](../synthesis/ukaben-study-knowledge-hub.md)
-- 親ハブ・公式導線: `https://shillest.net/`、`https://ssp.shillest.net/`
+- 全 19 回（大阪 #0〜#9・横浜 #1〜#9）書誌完全目録: [Ukaben Complete Session Catalog (2006–2017)](ukaben-complete-session-catalog.md)
+- テーマ別知識ハブ索引（6 クラスタ × `UKG-01`〜`UKG-08` 逆引き）: [Ukaben (study.shillest.net) Thematic Knowledge Hub](../synthesis/ukaben-study-knowledge-hub.md)
+- 親ハブ・公式導線: `https://shillest.net/`、`https://ssp.shillest.net/`、`https://study.shillest.net/next.html`、`https://study.shillest.net/other/`
 - 参加レポート例: Kongmu Web Station（大阪 #4: https://komugi.air-nifty.com/report/2008/11/ukaben-osaka4-023a.html ）、酢ろぐ！（大阪 #5: https://suzulog.air-nifty.com/blog/2009/07/post-8326.html ）、181号 じゆうちょう（横浜/川崎 #7: https://d.hatena.ne.jp/id181/20111012/p1 ）
 - その他、はてなアンテナ（UKAGAKA Aggregator）、Togetter、開発系 Wiki、`ghost-log` 等から参照されている。
 

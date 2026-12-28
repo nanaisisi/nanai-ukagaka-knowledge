@@ -24,9 +24,16 @@
 ## クイックナビゲーション
 
 - **全資料横断マスター目録**: [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md)
+- **うかべん（`study.shillest.net`）知識ハブ＆全 19 回完全目録**: [Ukaben Thematic Knowledge Hub](wiki/synthesis/ukaben-study-knowledge-hub.md) / [Complete Session Catalog](wiki/sources/ukaben-complete-session-catalog.md)
 - **Vault マスターインデックス**: [Master Index](index.md) / [Wiki Directory Index](wiki/index.md)
 - **分類体系と目録メタデータ規約**: [Ukagaka Taxonomy & Catalog Schema](wiki/concepts/ukagaka-taxonomy-and-catalog-schema.md)
 - **伺か構造層（全体アーキテクチャ）**: [Ukagaka Architecture Layers](wiki/concepts/ukagaka-architecture-layers.md)
 - **Vault 目的・方針**: [purpose.md](purpose.md)
 - **OKF v0.3 記述規約・運用ガイド**: [GEMINI.md](GEMINI.md) / [AGENTS.md](AGENTS.md)
+- **貢献ガイドライン・権利配慮ルール**: [CONTRIBUTING.md](CONTRIBUTING.md)
 - **更新履歴（監査ログ）**: [log.md](log.md)
+
+## ライセンスと第三者著作物・無ライセンス資料に関する注意
+
+- **本リポジトリ独自の構成・目録メタデータ・要約文**: [LICENSE](LICENSE)（**CC BY 4.0**）に基づき公開します。
+- **リンク先・参照先の外部資料（第三者著作物）**: 本リポジトリのライセンスは**一切適用されません**。伺か界隈の資料には**無ライセンス（原則 All Rights Reserved）**や独自利用規約の作品が多く含まれるため、本リポジトリには外部本文・画像・スライド・辞書等の転載を含めず、書誌メタデータと URL のみを記録しています。各資料の利用時は必ず配布元・権利者の規約を確認してください。
