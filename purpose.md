@@ -2,7 +2,7 @@
 title: "Vault Teleology & Strategic Anchors"
 type: meta
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 tags:
   - meta/teleology
   - ukagaka/catalog
@@ -34,6 +34,11 @@ status: stable
 
 - **コミュニティ製 AI ツール群（Action / Live Lookup 層）**: SSP 前提の辞書執筆・静的検査・実機検証・最新仕様の逐次検索・稼働中 SSP 操作を担う。
 - **本 Vault（Map / Synthesis / Preservation 層）**: **所有者自身の長期知識基盤**および**ベースウェア実装者・マルチベースウェア検証者（`nam` / `nanai-ghost` 等）向けリファレンス**に軸足を置き、エコシステム全体地図・仕様境界と互換罠・歴史的背景（うかべん等）・リンク死活とアーカイブ保全を維持する。
+
+## Known Biases & Coverage Caveats
+
+- **自作リポジトリ系への比重の偏り**: 本 Vault は汎用目録とメンテナ自身の開発プロジェクト（`nam` / `nanai-ghost`・派生ベースウェア構想等）の設計基盤を兼ねているため、自作リポジトリや互換実装観点のノート比率が高い。これはエコシステム内での優先度・優劣を意味するものではない。
+- **時代・調査時期の偏り**: 現行の `ukatech`・SSP・近年の AI/MCP 連携および「うかべん（2006–2017）」の資料比重が高く、2000 年代〜2010 年代の個人解説サイト・各種 SAORI/PLUGIN・中間世代の資料群は継続調査・補完対象である。
 
 ## Open Maintenance Theses
 
