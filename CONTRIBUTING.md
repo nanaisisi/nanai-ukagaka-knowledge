@@ -21,7 +21,7 @@
 
 ## 3. Formatting & OKF v0.3 Checks
 
-- すべての内部リンクは相対 Markdown リンクを使用する。
+- すべての内部リンクは相対 Markdown リンクを使用する（Obsidian から編集する場合は、**設定 → ファイルとリンク →「Wikilink を使用」をオフ** にすると標準 Markdown リンクが維持されます）。
 - Markdown テーブル内で `<br>` などのインライン HTML タグを使用しない。
 - `wiki/` 配下のノート（`wiki/index.md` を除く）は [GEMINI.md](GEMINI.md) の OKF v0.3 フロントマター規約に従う。
 - エージェント生成・編集ノートに `verified:` を自動付与しない（人間レビュー後にのみ付与）。

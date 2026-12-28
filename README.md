@@ -1,6 +1,19 @@
 # `nanai-ukagaka-knowledge`
 
-デスクトップマスコット文化・技術体系である **「伺か（Ukagaka）」** に関する一次仕様・SHIORI・ベースウェア・拡張モジュール・開発ツール・ポータル・歴史的アーカイブ資料群を体系的に分類・目録化する、**Open Knowledge Format (OKF v0.3)** 準拠の公開ナレッジベース（Vault）です。
+デスクトップマスコット文化・技術体系である **「伺か（Ukagaka）」** に関する一次仕様・SHIORI・ベースウェア・拡張モジュール・開発ツール・ポータル・歴史的アーカイブ資料群を体系的に分類・目録化する、**Obsidian Vault 対応・Open Knowledge Format (OKF v0.3) 準拠**の公開ナレッジベースです。
+
+そのまま **Obsidian の保管庫（Vault）** として開くことで、ノート間の相互リンクやグラフビュー（`Ctrl+G`）、タグ・全文検索を使って資料群を探索できます。
+
+## Obsidian で開く（推奨）
+
+1. 本リポジトリをクローン（または ZIP ダウンロードして展開）します。
+   ```bash
+   git clone https://github.com/nanaisisi/nanai-ukagaka-knowledge.git
+   ```
+2. **Obsidian** を起動し、**「フォルダを保管庫として開く（Open folder as vault）」** から展開したフォルダを選択します。
+3. [index.md](index.md) を起点にリンクを辿るほか、グラフビュー（`Ctrl+G`）で仕様・ベースウェア・SHIORI・設計ノート間のつながりを俯瞰できます。
+
+> **Obsidian からの編集時のヒント**: `.obsidian/` は `.gitignore` で除外されているため、閲覧や個人カスタマイズはそのまま行えます。ノートを編集・コントリビュートする場合は、OKF v0.3 の相対 Markdown リンク形式を保つため、**設定 → ファイルとリンク →「Wikilink を使用」をオフ** にしておくことを推奨します。
 
 ## 目的と収録方針
 
