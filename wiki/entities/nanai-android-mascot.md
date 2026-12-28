@@ -37,6 +37,9 @@ aliases:
 
 - **Repository**: https://github.com/nanaisisi/nanai-android-mascot (`MIT OR Apache-2.0`)
 - **Windows Scoop Bucket**: https://github.com/nanaisisi/nanai-android-mascot-scoop-bucket (`Unlicense`)
+- **Companion Spec Mirrors**:
+  - `doc-nam-spec`: https://github.com/nanaisisi/doc-nam-spec（`main` / `v0.2.2` = リリース版独自仕様、`dev` = 開発中仕様）
+  - `doc-ssp-inferred-spec`: https://github.com/nanaisisi/doc-ssp-inferred-spec（旧名 `doc-ssp-spec`。公式 `ukadoc-spec` / `ukadoc-ssp` 未記載挙動の実機検証・推測メモ。非公式）
 - **Catalog IDs**: `UKG-02-06` (`nam`), `UKG-02-13` (Scoop Bucket)
 
 `nanai-android-mascot`（`nam`）は、レガシーな C++ SHIORI DLL・さくらスクリプト・SERIKO・バルーン・`.nar` エコシステムを現代の **Windows および Android** 上で動作させる、SSP 互換ファーストの伺かマスコットベースウェアである。
@@ -59,7 +62,7 @@ aliases:
 
 - **SHIORI ハイブリッド実行戦略**: `satoriya` / `yaya` / `kawari` は `cc`/NDK による静的リンクを標準とし、Rust 製 `pasta_shiori` も統合。Windows レガシー DLL は `nam-shiori-host` 経由で隔離実行（背景・注意点は [SHIORI Out-of-Process Helper & stdio Pipe IPC](../concepts/shiori-out-of-process-stdio-ipc.md) を参照）、Android は Google Play DFM およびサイドロード `.so` に対応。
 - **ウィンドウ・HiDPI・スナップ不変条件**: `monitor.work_area()` 基準。バルーンは Y 軸のみ厳格クランプ（X 自由）、シェルは境界クランプなしで X/Y 独立スナップ（`Initial` / `Monitor` / `Character`、`Ctrl` で一時無効化）、ドラッグ追従は `requestAnimationFrame` コアレス。
-- **3 層仕様ガバナンス**: `docs/doc/`（内部仕様）× `docs/ukadoc-spec/`・`docs/ukadoc-ssp/`（公式サブモジュール）× `docs/spec/`（適合マトリクス）を `npm run verify:spec` で検証。品質ゲートとして `cargo-coupling`（循環 0）・`deslop-please`・Biome を運用。
+- **3 層仕様ガバナンス**: `docs/doc/`（内部仕様）× `docs/ukadoc-spec/`・`docs/ukadoc-ssp/`（公式サブモジュール）× `docs/spec/`（適合マトリクス）を `npm run verify:spec` で検証。品質ゲートとして `cargo-coupling`（循環 0）・`deslop-please`・Biome を運用。独自仕様は `doc-nam-spec`（`main` = リリース版 / `dev` = 開発版）、非公式の SSP 実機推測・暗黙挙動メモは `doc-ssp-inferred-spec` として独立ミラーする。
 
 ## Distribution (Windows Scoop)
 

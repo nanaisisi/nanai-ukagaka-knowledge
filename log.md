@@ -2,6 +2,7 @@
 
 ## 2026-12-29
 
+- **update**: Recorded companion spec mirror repositories `doc-nam-spec` (`main`/`v0.2.2` + `dev`) and renamed unofficial SSP behavior notes repo `doc-ssp-inferred-spec` (formerly `doc-ssp-spec`) in `wiki/entities/nanai-android-mascot.md` and `wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md`.
 - **docs**: Added scope/coverage bias notice (weight toward maintainer's `nam` ecosystem repositories and era/survey-period coverage skew) to `README.md` and `purpose.md`.
 - **docs**: Documented Obsidian Vault usage (`Open folder as vault`, graph view, `.obsidian/` gitignore, and disabling Wikilinks when contributing) in `README.md` and `CONTRIBUTING.md`.
 - **absorb / compile / sanitize**: Absorbed `nam` ecosystem repositories (`nanai-android-mascot`, `nanai-ghost`, `nanai-android-mascot-scoop-bucket`), upstream web/Android references (`Engawa`, `pono-droid`), architecture concepts (`nam-and-ghost-ecosystem-architecture.md`, `shiori-out-of-process-stdio-ipc.md`), entity dossiers (`nanai-android-mascot.md`, `nanai-ghost.md`), and sanitized baseware expansion/Phase 0 design plans (`ukagaka-baseware-expansion-plan.md`, `nanai-qtgaka-phase0-design.md`, `nanai-android-web-wrappers-phase0-design.md`) via `raw/surveys/2026-12-29-nam-ecosystem-and-baseware-plans-absorption.md`; updated `UKG-02` (`UKG-02-06` URL + `UKG-02-11`–`13`) and `UKG-05` (`UKG-05-15`), bringing `master-resource-catalog.md` from 86 to **90 entries**.

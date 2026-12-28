@@ -71,6 +71,7 @@ SSP と `nam` の双方で無改変動作させるゴースト・シェル資産
 1. 仕様が曖昧なタグ・イベント・設定項目に遭遇したら、推測で実装・記述せず **`ukagaka-doc` MCP (`UKG-01-04`)** または **`ukadoc-spec` (`UKG-01-02`)** を一次確認する。
 2. SHIORI 固有挙動は各公式ドキュメント（`UKG-03-01` / `UKG-03-03` / `UKG-03-05` / `UKG-03-06`）を確認し、必要に応じて単体評価ツールや `kosui` / `satori.dll` Lint で検証する。
 3. ベースウェア間の挙動差（SSP vs `nam` / `ninixw` 等）が見つかった場合は、仕様書側の記述と SSP 実挙動を切り分け、リファレンスゴースト上の再現ケースへ落とし込む。
+4. 公式ドキュメントに明記されない SSP 実機検証・推測メモは、一次仕様（`ukadoc-spec` / `ukadoc-ssp`）とは分離した非公式ノート（[doc-ssp-inferred-spec](https://github.com/nanaisisi/doc-ssp-inferred-spec)）として管理し、`nam` 独自仕様（[doc-nam-spec](https://github.com/nanaisisi/doc-nam-spec)）と混在させない。
 
 ## Related Notes
 
