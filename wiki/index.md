@@ -8,6 +8,8 @@ Compiled knowledge directory for this OKF v0.3 bundle (see [Master Index](../ind
 - [Ukagaka Architecture Layers](concepts/ukagaka-architecture-layers.md)
 - [Ukagaka Cross-Baseware Compatibility Pitfalls](concepts/ukagaka-cross-baseware-compatibility-pitfalls.md)
 - [Ukagaka Distribution & Community Conventions](concepts/ukagaka-distribution-and-community-conventions.md)
+- [nam & nanai-ghost Ecosystem Architecture](concepts/nam-and-ghost-ecosystem-architecture.md)
+- [SHIORI Out-of-Process Helper & stdio Pipe IPC](concepts/shiori-out-of-process-stdio-ipc.md)
 
 ## Domain Resource Catalogs (`wiki/sources/`)
 
@@ -25,9 +27,14 @@ Compiled knowledge directory for this OKF v0.3 bundle (see [Master Index](../ind
 - [Ukagaka Dream Team](entities/ukagaka-dream-team.md)
 - [YAYA SHIORI Project (YAYA-shiori)](entities/yaya-shiori-project.md)
 - [Cross-Platform Baseware Projects (ninix, Ikagaka, Utatane, nam)](entities/cross-platform-baseware-projects.md)
+- [nanai-android-mascot (nam)](entities/nanai-android-mascot.md)
+- [nanai-ghost](entities/nanai-ghost.md)
 
 ## Syntheses (`wiki/synthesis/`)
 
 - [Master Resource Catalog (Ukagaka Knowledge Directory)](synthesis/master-resource-catalog.md)
 - [UKG-08: nam & nanai-ghost Specification Reference & Verification Map](synthesis/nam-and-nanai-ghost-spec-reference-map.md)
+- [Ukagaka Baseware Expansion Plan (nam, nanai-qtgaka, Android Web Wrappers)](synthesis/ukagaka-baseware-expansion-plan.md)
+- [nanai-qtgaka Phase 0 Architecture & Strict-C Design Specification](synthesis/nanai-qtgaka-phase0-design.md)
+- [Android Web-Wrapper Baseware Phase 0 Design (Engawa & Ikagaka)](synthesis/nanai-android-web-wrappers-phase0-design.md)
 - [Ukaben (study.shillest.net) Thematic Knowledge Hub](synthesis/ukaben-study-knowledge-hub.md)

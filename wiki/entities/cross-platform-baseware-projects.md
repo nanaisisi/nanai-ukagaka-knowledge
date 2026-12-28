@@ -3,7 +3,7 @@ title: "Cross-Platform Baseware Projects (ninix, Ikagaka, Utatane, nam)"
 type: entity
 description: "Windows 中心で発展した伺か文化を Linux・macOS・Web ブラウザ・Android へ展開する主要オープンソース互換ベースウェア開発群の系譜と役割。"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 tags:
   - entity/ecosystem
   - ukagaka/baseware
@@ -14,6 +14,8 @@ sources:
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
   - id: gap-fill-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
+  - id: nam-absorption-2026-12-29
+    resource: "/raw/surveys/2026-12-29-nam-ecosystem-and-baseware-plans-absorption.md"
 generated:
   by: knowledge-compiler/gemini-neon
   at: "2026-12-28T10:25:00Z"
@@ -21,6 +23,8 @@ x-kc-complements:
   - "/wiki/sources/basewares-catalog.md"
   - "/wiki/concepts/ukagaka-cross-baseware-compatibility-pitfalls.md"
   - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
+  - "/wiki/entities/nanai-android-mascot.md"
+  - "/wiki/synthesis/ukagaka-baseware-expansion-plan.md"
 aliases:
   - "クロスプラットフォーム互換ベースウェア群"
   - "ninix / Ikagaka / Utatane"
@@ -37,7 +41,8 @@ aliases:
 | **`ninix` 系譜（`ninix-aya` → `ninix-kagari` / `ninixw`）** | Linux / Unix 系（X11 / Wayland） | https://github.com/Tatakinov/ninix-kagari / https://github.com/Tatakinov/ninixw | `UKG-02-02`, `UKG-02-03` | Linux 向け老舗 `ninix-aya` の思想を引き継ぎ、現代 Linux デスクトップ環境向けに保守・再設計されているオープンソース系譜。 |
 | **`Ikagaka` / `Cuttlebone`** | Web Browser / Electron | https://github.com/Ikagaka / https://github.com/Ikagaka/cuttlebone | `UKG-02-04`, `UKG-02-05` | Emscripten / WebAssembly 等による SHIORI のブラウザ実行と、DOM/Canvas 描画ライブラリ（Cuttlebone）のモジュール化を開拓。 |
 | **`Utatane`（転寝）** | macOS 14+ (Apple Silicon / Intel) | https://github.com/opera7133/Utatane | `UKG-02-10` | 歴史的な偽林檎（`UKG-02-09`）に代わり、現代 macOS で `.nar`・SSTP・HEADLINE・ネイティブ SAORI 互換（`mciaudior` 等）を実現する実装。 |
-| **`nanai-android-mascot` (`nam`)** | Android / Windows (Rust + Tauri v2 + WASM) | [UKG-08 Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md) | `UKG-02-06` | SSP 互換ファーストを掲げ、静的リンク SHIORI・DLL プロキシ隔離・Canvas 2D でモバイル/デスクトップ両対応を目指す実装。 |
+| **`Engawa` / `pono-droid` (`ukagaka-irono`)** | Web Browser / Android | https://github.com/ukagaka-irono/Engawa / https://github.com/ukagaka-irono/pono-droid | `UKG-02-11`, `UKG-02-12` | モダンブラウザ向け WASM 同梱ベースウェア `Engawa` と、Kotlin ネイティブ Android ベースウェア `pono-droid` の現役プロジェクト群。 |
+| **`nanai-android-mascot` (`nam`)** | Android / Windows (Rust + Tauri v2 + WASM) | https://github.com/nanaisisi/nanai-android-mascot | `UKG-02-06`, `UKG-02-13` | SSP 互換ファーストを掲げ、静的リンク SHIORI・DLL プロキシ隔離・Canvas 2D でモバイル/デスクトップ両対応を目指す実装（詳細: [nanai-android-mascot](nanai-android-mascot.md)）。 |
 
 ## Shared Engineering Challenges
 
@@ -51,4 +56,6 @@ aliases:
 - [UKG-02: Basewares Catalog](../sources/basewares-catalog.md)
 - [Cross-Baseware Compatibility Pitfalls](../concepts/ukagaka-cross-baseware-compatibility-pitfalls.md)
 - [ukatech & SSP Ecosystem](ukatech-and-ssp-ecosystem.md)
+- [nanai-android-mascot (nam)](nanai-android-mascot.md)
 - [UKG-08: nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)
+- [Ukagaka Baseware Expansion Plan](../synthesis/ukagaka-baseware-expansion-plan.md)

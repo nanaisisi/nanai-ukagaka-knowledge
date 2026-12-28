@@ -1,5 +1,9 @@
 # Vault Activity Log
 
+## 2026-12-29
+
+- **absorb / compile / sanitize**: Absorbed `nam` ecosystem repositories (`nanai-android-mascot`, `nanai-ghost`, `nanai-android-mascot-scoop-bucket`), upstream web/Android references (`Engawa`, `pono-droid`), architecture concepts (`nam-and-ghost-ecosystem-architecture.md`, `shiori-out-of-process-stdio-ipc.md`), entity dossiers (`nanai-android-mascot.md`, `nanai-ghost.md`), and sanitized baseware expansion/Phase 0 design plans (`ukagaka-baseware-expansion-plan.md`, `nanai-qtgaka-phase0-design.md`, `nanai-android-web-wrappers-phase0-design.md`) via `raw/surveys/2026-12-29-nam-ecosystem-and-baseware-plans-absorption.md`; updated `UKG-02` (`UKG-02-06` URL + `UKG-02-11`–`13`) and `UKG-05` (`UKG-05-15`), bringing `master-resource-catalog.md` from 86 to **90 entries**.
+
 ## 2026-12-28
 
 - **ingest / compile / refine**: Added `raw/surveys/2026-12-28-community-ai-tools-and-mcp-survey.md` and registered 4 verified community AI tooling entries in `UKG-05` (`UKG-05-11` SSP built-in MCP server / `mcp.exe`, `UKG-05-12` ghost search remote MCP, `UKG-05-13` local/self-hosted `ukagaka-doc-mcp`, `UKG-05-14` official documentation `llms.txt` endpoints), bringing `master-resource-catalog.md` from 82 to **86 entries**, and clarified vault positioning vs. community AI tools in `purpose.md` and `dev-tools-and-ai-workflows-catalog.md`.

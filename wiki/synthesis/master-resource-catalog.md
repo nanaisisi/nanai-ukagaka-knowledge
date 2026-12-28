@@ -3,7 +3,7 @@ title: "Master Resource Catalog (Ukagaka Knowledge Directory)"
 type: synthesis
 description: "UKG-01〜UKG-07 に分類された全伺か資料群の横断マスター目録（ID・ドメイン・URL・Authority・Status・Archive・詳細ノートを一元管理）。"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 tags:
   - synthesis/catalog
   - ukagaka/master-index
@@ -18,6 +18,8 @@ sources:
     resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
   - id: community-ai-tools-mcp-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-community-ai-tools-and-mcp-survey.md"
+  - id: nam-absorption-2026-12-29
+    resource: "/raw/surveys/2026-12-29-nam-ecosystem-and-baseware-plans-absorption.md"
 generated:
   by: knowledge-compiler/gemini-neon
   at: "2026-12-28T10:55:00Z"
@@ -37,17 +39,17 @@ aliases:
 
 # Master Resource Catalog (Ukagaka Knowledge Directory)
 
-本ドキュメントは、`nanai-ukagaka-knowledge` に登録された全資料群の**横断マスター目録**である。メタデータ定義（`Authority` / `Status` / `Archive`）は [Ukagaka Taxonomy & Catalog Schema](../concepts/ukagaka-taxonomy-and-catalog-schema.md) を参照。最終確認日: **2026-12-28**。
+本ドキュメントは、`nanai-ukagaka-knowledge` に登録された全資料群の**横断マスター目録**である。メタデータ定義（`Authority` / `Status` / `Archive`）は [Ukagaka Taxonomy & Catalog Schema](../concepts/ukagaka-taxonomy-and-catalog-schema.md) を参照。最終確認日: **2026-12-29**。
 
 ## Summary by Domain
 
 | Code | Domain | Registered Entries | Detail Note |
 | :--- | :--- | :--- | :--- |
 | `UKG-01` | コア仕様・プロトコル・設定ファイル | 27 | [ukadoc-and-ukatech-specifications.md](../sources/ukadoc-and-ukatech-specifications.md) |
-| `UKG-02` | ベースウェア（実行基盤） | 10 | [basewares-catalog.md](../sources/basewares-catalog.md) |
+| `UKG-02` | ベースウェア（実行基盤） | 13 | [basewares-catalog.md](../sources/basewares-catalog.md) |
 | `UKG-03` | SHIORI（思考エンジン） | 9 | [shiori-engines-catalog.md](../sources/shiori-engines-catalog.md) |
 | `UKG-04` | 拡張モジュール・表現資産 | 11 | [extensions-and-assets-catalog.md](../sources/extensions-and-assets-catalog.md) |
-| `UKG-05` | 開発ツール・テンプレート・AI 支援 | 14 | [dev-tools-and-ai-workflows-catalog.md](../sources/dev-tools-and-ai-workflows-catalog.md) |
+| `UKG-05` | 開発ツール・テンプレート・AI 支援 | 15 | [dev-tools-and-ai-workflows-catalog.md](../sources/dev-tools-and-ai-workflows-catalog.md) |
 | `UKG-06` | ポータル・配布・検索・コミュニティ | 11 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
 | `UKG-07` | 歴史・文化・消失アーカイブ | 4 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
 | `UKG-08` | 互換実装・検証観点（`nam` & `nanai-ghost`） | Reference Map | [nam-and-nanai-ghost-spec-reference-map.md](nam-and-nanai-ghost-spec-reference-map.md) |
@@ -88,11 +90,14 @@ aliases:
 | `UKG-02-03` | `UKG-02` | ninixw | https://github.com/Tatakinov/ninixw | `primary` | `active` | - |
 | `UKG-02-04` | `UKG-02` | Ikagaka (`Ikagaka.js`) | https://github.com/Ikagaka | `primary` | `maintenance` | https://ikagaka.github.io/Ikagaka.demo/ |
 | `UKG-02-05` | `UKG-02` | Cuttlebone | https://github.com/Ikagaka/cuttlebone | `primary` | `maintenance` | - |
-| `UKG-02-06` | `UKG-02` | `nanai-android-mascot` (`nam`) | [UKG-08 Spec Reference Map](nam-and-nanai-ghost-spec-reference-map.md) | `primary` | `active` | - |
+| `UKG-02-06` | `UKG-02` | `nanai-android-mascot` (`nam`) | https://github.com/nanaisisi/nanai-android-mascot | `primary` | `active` | https://github.com/nanaisisi/nanai-android-mascot-scoop-bucket |
 | `UKG-02-07` | `UKG-02` | MATERIA（うさださくら） | https://usada.sakura.vg/ | `archive` | `legacy` | https://web.archive.org/web/*/https://usada.sakura.vg/ |
 | `UKG-02-08` | `UKG-02` | C.R.O.W. (`crow`) | http://crow.aqrs.jp/ | `archive` | `legacy` | https://web.archive.org/web/*/http://crow.aqrs.jp/ |
 | `UKG-02-09` | `UKG-02` | 偽林檎（NiseRingo） | http://www.ps.sakura.ne.jp/~phonohawk/ | `archive` | `dead-archived` | https://web.archive.org/web/*/http://www.ps.sakura.ne.jp/~phonohawk/ |
 | `UKG-02-10` | `UKG-02` | Utatane（転寝） | https://github.com/opera7133/Utatane | `primary` | `active` | https://dl.wmsci.com/utatane/ |
+| `UKG-02-11` | `UKG-02` | Engawa (`ukagaka-irono/Engawa`) | https://github.com/ukagaka-irono/Engawa | `primary` | `active` | - |
+| `UKG-02-12` | `UKG-02` | pono-droid (`ukagaka-irono/pono-droid`) | https://github.com/ukagaka-irono/pono-droid | `primary` | `active` | - |
+| `UKG-02-13` | `UKG-02` | `nanai-android-mascot` Scoop Bucket | https://github.com/nanaisisi/nanai-android-mascot-scoop-bucket | `primary` | `active` | - |
 | `UKG-03-01` | `UKG-03` | YAYA (`yaya-shiori` / `yaya-docs`) | https://yaya-shiori.github.io/yaya-docs/ | `primary` | `active` | https://github.com/YAYA-shiori/yaya-shiori |
 | `UKG-03-02` | `UKG-03` | YAYA システム辞書 (`yaya-dic`) | https://github.com/YAYA-shiori/yaya-dic | `primary` | `active` | - |
 | `UKG-03-03` | `UKG-03` | 里々 (`satoriya-shiori` / `satori-docs`) | https://ukatech.shillest.net/satori-docs/ | `primary` | `active` | https://github.com/ukatech/satoriya-shiori |
@@ -127,6 +132,7 @@ aliases:
 | `UKG-05-12` | `UKG-05` | ゴースト検索用リモート MCP | https://buynowforsale.shillest.net/ghosts/mcp | `secondary` | `active` | - |
 | `UKG-05-13` | `UKG-05` | `ukagaka-doc-mcp`（ローカル/セルフホスト版） | https://github.com/finelagusaz/ukagaka-doc-mcp | `secondary` | `active` | - |
 | `UKG-05-14` | `UKG-05` | 公式ドキュメント群 `llms.txt` インデックス | https://ukatech.shillest.net/ukadoc-spec/llms.txt | `primary` | `active` | - |
+| `UKG-05-15` | `UKG-05` | `nanai-ghost`（互換検証リファレンス群） | https://github.com/nanaisisi/nanai-ghost | `secondary` | `active` | - |
 | `UKG-06-01` | `UKG-06` | 独立伺か研究施設 ばぐとら研究所 | https://ssp.shillest.net/ | `primary` | `active` | - |
 | `UKG-06-02` | `UKG-06` | ゴーストキャプターさくら | http://buynowforsale.shillest.net/ghosts/ | `secondary` | `active` | - |
 | `UKG-06-03` | `UKG-06` | うかフィード (`feed.ukagaka.net`) | https://feed.ukagaka.net/ | `secondary` | `active` | - |
@@ -155,4 +161,5 @@ aliases:
 
 - [Ukagaka Taxonomy & Catalog Schema](../concepts/ukagaka-taxonomy-and-catalog-schema.md)
 - [nam & nanai-ghost Spec Reference Map](nam-and-nanai-ghost-spec-reference-map.md)
+- [Ukagaka Baseware Expansion Plan](ukagaka-baseware-expansion-plan.md)
 - [Ukaben (study.shillest.net) Thematic Knowledge Hub](ukaben-study-knowledge-hub.md)

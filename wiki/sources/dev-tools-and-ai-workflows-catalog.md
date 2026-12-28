@@ -3,7 +3,7 @@ title: "UKG-05: Dev Tools, Templates & AI Workflows Catalog"
 type: source-summary
 description: "辞書エディタ（さとりすと2）・静的検査/検証ツール（Tama/tamacs・幸水・里々 Lint）・公式テンプレートゴースト（紺野ややめ・ポストと狛犬）・AI 協調開発スキル・MCP サーバーの目録。"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 tags:
   - ukagaka/tools
   - ukagaka/ai-workflow
@@ -19,6 +19,8 @@ sources:
     resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
   - id: community-ai-tools-mcp-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-community-ai-tools-and-mcp-survey.md"
+  - id: nam-absorption-2026-12-29
+    resource: "/raw/surveys/2026-12-29-nam-ecosystem-and-baseware-plans-absorption.md"
 generated:
   by: knowledge-compiler/gemini-neon
   at: "2026-12-28T10:55:00Z"
@@ -28,6 +30,7 @@ x-kc-complements:
   - "/wiki/entities/yaya-shiori-project.md"
   - "/wiki/concepts/ukagaka-distribution-and-community-conventions.md"
   - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
+  - "/wiki/entities/nanai-ghost.md"
 aliases:
   - "UKG-05"
   - "開発ツール・AI ワークフロー目録"
@@ -52,6 +55,7 @@ aliases:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `UKG-05-09` | **紺野ややめ (`konnoyayame`)** | YAYA | https://github.com/YAYA-shiori/konnoyayame | `primary` | `active` | - | YAYA 公式代表テンプレートゴースト。標準構成と AI/CLI 検証フロー（`tamacs` 等）に対応。 |
 | `UKG-05-10` | **ポストと狛犬 (`POST_and_KOMAINU_V2`)** | 里々 (SATORI) | https://github.com/ukatech/POST_and_KOMAINU_V2 | `primary` | `active` | - | 里々の公式代表サンプル・テンプレートゴースト。UTF-8・Unicode 版 `satori.dll` および最新 SSP 向けに改修保守。 |
+| `UKG-05-15` | **`nanai-ghost`（互換検証リファレンス群）** | SSP / `nam` 他（SATORI / YAYA / Pasta） | https://github.com/nanaisisi/nanai-ghost | `secondary` | `active` | - | マルチベースウェア互換検証用リファレンスゴースト（`mock_nanai`）・`simple2000` モジュラーシェル群・`Bad Apple!!` ベンチマーク計画（詳細: [nanai-ghost](../entities/nanai-ghost.md)）。 |
 
 ## 3. AI-Assisted Development Skills & MCP Infrastructure
 
@@ -96,4 +100,5 @@ aliases:
 - [Distribution & Community Conventions](../concepts/ukagaka-distribution-and-community-conventions.md)
 - [ukatech & SSP Ecosystem](../entities/ukatech-and-ssp-ecosystem.md)
 - [YAYA SHIORI Project](../entities/yaya-shiori-project.md)
+- [nanai-ghost](../entities/nanai-ghost.md)
 - [Master Resource Catalog](../synthesis/master-resource-catalog.md)

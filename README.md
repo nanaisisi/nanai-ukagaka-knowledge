@@ -24,6 +24,7 @@
 ## クイックナビゲーション
 
 - **全資料横断マスター目録**: [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md)
+- **`nam` 系アーキテクチャ＆拡張計画**: [nanai-android-mascot (`nam`)](wiki/entities/nanai-android-mascot.md) / [nanai-ghost](wiki/entities/nanai-ghost.md) / [Baseware Expansion Plan](wiki/synthesis/ukagaka-baseware-expansion-plan.md) / [SHIORI stdio Pipe IPC](wiki/concepts/shiori-out-of-process-stdio-ipc.md)
 - **うかべん（`study.shillest.net`）知識ハブ＆全 19 回完全目録**: [Ukaben Thematic Knowledge Hub](wiki/synthesis/ukaben-study-knowledge-hub.md) / [Complete Session Catalog](wiki/sources/ukaben-complete-session-catalog.md)
 - **Vault マスターインデックス**: [Master Index](index.md) / [Wiki Directory Index](wiki/index.md)
 - **分類体系と目録メタデータ規約**: [Ukagaka Taxonomy & Catalog Schema](wiki/concepts/ukagaka-taxonomy-and-catalog-schema.md)

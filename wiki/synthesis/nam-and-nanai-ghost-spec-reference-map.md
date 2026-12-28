@@ -3,7 +3,7 @@ title: "UKG-08: nam & nanai-ghost Specification Reference & Verification Map"
 type: synthesis
 description: "SSP 互換ベースウェア実装（nanai-android-mascot / nam）とマルチベースウェア対応ゴースト制作（nanai-ghost）において参照すべき一次仕様と検証観点の対応表。"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 tags:
   - synthesis/verification
   - ukagaka/compatibility
@@ -16,6 +16,8 @@ sources:
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
   - id: gap-fill-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
+  - id: nam-absorption-2026-12-29
+    resource: "/raw/surveys/2026-12-29-nam-ecosystem-and-baseware-plans-absorption.md"
 generated:
   by: knowledge-compiler/gemini-neon
   at: "2026-12-28T10:30:00Z"
@@ -27,6 +29,11 @@ x-kc-complements:
   - "/wiki/sources/basewares-catalog.md"
   - "/wiki/sources/shiori-engines-catalog.md"
   - "/wiki/synthesis/master-resource-catalog.md"
+  - "/wiki/entities/nanai-android-mascot.md"
+  - "/wiki/entities/nanai-ghost.md"
+  - "/wiki/concepts/nam-and-ghost-ecosystem-architecture.md"
+  - "/wiki/concepts/shiori-out-of-process-stdio-ipc.md"
+  - "/wiki/synthesis/ukagaka-baseware-expansion-plan.md"
 aliases:
   - "UKG-08"
   - "nam・nanai-ghost 仕様参照マップ"
@@ -75,4 +82,11 @@ SSP と `nam` の双方で無改変動作させるゴースト・シェル資産
 - [UKG-03: SHIORI Engines Catalog](../sources/shiori-engines-catalog.md)
 - [UKG-05: Dev Tools & AI Workflows Catalog](../sources/dev-tools-and-ai-workflows-catalog.md)
 - [Cross-Platform Baseware Projects](../entities/cross-platform-baseware-projects.md)
+- [nanai-android-mascot (nam)](../entities/nanai-android-mascot.md)
+- [nanai-ghost](../entities/nanai-ghost.md)
+- [nam & nanai-ghost Ecosystem Architecture](../concepts/nam-and-ghost-ecosystem-architecture.md)
+- [SHIORI Out-of-Process Helper & stdio Pipe IPC](../concepts/shiori-out-of-process-stdio-ipc.md)
+- [Ukagaka Baseware Expansion Plan](ukagaka-baseware-expansion-plan.md)
+- [nanai-qtgaka Phase 0 Architecture & Strict-C Design Specification](nanai-qtgaka-phase0-design.md)
+- [Android Web-Wrapper Baseware Phase 0 Design](nanai-android-web-wrappers-phase0-design.md)
 - [Master Resource Catalog](master-resource-catalog.md)
