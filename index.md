@@ -61,5 +61,5 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | [Vault Schema & Compiler Protocol](GEMINI.md) | `meta/schema` | OKF v0.3 フロントマター・目録語彙・リンク不変条件。 |
 | [Vault Governance Rules](AGENTS.md) | `meta/governance` | 公開境界・編集不変条件・コミット規約。 |
 | [Contributing & Rights Guide](CONTRIBUTING.md) | `meta/governance` | 著作権・無ライセンス資料の扱い・転載禁止・追加手順。 |
-| [License & Third-Party Rights Notice](LICENSE) | `meta/legal` | 独自記述部分 CC BY 4.0 と外部/無ライセンス資料除外条項。 |
+| [License & Third-Party Rights Notice](LICENSE) | `meta/legal` | 独自記述部分 CC0 1.0 と外部/無ライセンス資料除外条項。 |
 | [Vault Activity Log](log.md) | `meta/audit` | Chronological audit log of repository operations. |

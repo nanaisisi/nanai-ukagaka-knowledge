@@ -1,20 +1,20 @@
 # Licensing & Third-Party Rights Notice (`nanai-ukagaka-knowledge`)
 
-## 1. Original Content of This Repository (CC BY 4.0)
+## 1. Original Content of This Repository (CC0 1.0 Universal)
 
-Copyright (c) 2026 nanaisisi and contributors
+Unless otherwise noted, the **original text, taxonomy structure, catalog metadata, and documentation authored within this repository** are dedicated to the public domain under the **Creative Commons Zero v1.0 Universal (CC0 1.0) Public Domain Dedication**.
 
-Unless otherwise noted, the **original text, taxonomy structure, catalog metadata, and documentation authored within this repository** are licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+- Legal Code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+- Human-readable summary: https://creativecommons.org/publicdomain/zero/1.0/
 
-- License text: https://creativecommons.org/licenses/by/4.0/legalcode
-- Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+To the extent possible under law, the authors have waived all copyright and related or neighboring rights to the original content authored in this repository.
 
 ## 2. Strict Exclusion of Third-Party & Unlicensed Works
 
-**The license in Section 1 applies ONLY to original authoring in this repository and does NOT apply to any external resource referenced, linked, or indexed here.**
+**The CC0 1.0 dedication in Section 1 applies ONLY to original authoring in this repository and does NOT apply to any external resource referenced, linked, or indexed here.**
 
 - All external websites, specifications, basewares, SHIORI/SAORI/MAKOTO/PLUGIN modules, ghosts, shells, balloons, presentation slides, recordings, videos, blog posts, and archives referenced in this catalog remain the property of their respective copyright holders.
-- Many historical and community resources in the Ukagaka ecosystem carry **no explicit open license (unlicensed = All Rights Reserved by default)** or specify **custom redistribution/usage terms**. Listing a URL or bibliographic metadata in this catalog does **not** grant permission to copy, redistribute, train on, or modify those external works.
+- Many historical and community resources in the Ukagaka ecosystem carry **no explicit open license (unlicensed = All Rights Reserved by default)** or specify **custom redistribution/usage terms**. Listing a URL or bibliographic metadata in this catalog does **not** waive third-party rights or grant permission to copy, redistribute, train on, or modify those external works.
 - This repository intentionally records **only bibliographic metadata, URLs, verification status, and original brief summaries** — it does **not** mirror or reproduce external slide decks, scripts, images, dictionaries, or full articles.
 - Always check the license or `readme.txt` / terms of use on each destination site before reusing any linked resource.
 
