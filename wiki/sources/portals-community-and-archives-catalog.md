@@ -14,6 +14,8 @@ status: stable
 sources:
   - id: initial-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
+  - id: shillest-ukaben-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-shillest-and-ukaben-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
   at: "2026-12-28T08:15:00Z"
@@ -42,6 +44,8 @@ aliases:
 | `UKG-06-05` | **GHOST TOWN** | ゴースト検索データベース | https://ghosttown.mikage.jp/ | `secondary` | `active` | https://web.archive.org/web/*/https://ghosttown.mikage.jp/ | 登録ゴーストの属性・タグ・配布元を検索できる定番データベース（姉妹館として `BALLOON TOWN` を併設）。 |
 | `UKG-06-06` | **うかろだ。2nd** | ファイルアップローダー | http://colorbox.saloon.jp/ghost_nar/ | `secondary` | `active` | https://web.archive.org/web/*/http://colorbox.saloon.jp/ghost_nar/ | ゴースト・追加シェル・フリーシェル・バルーン等の `.nar` 配布に広く利用されるアップローダー。 |
 | `UKG-06-07` | **Ukagaka Dream Team** | 英語圏コミュニティ・翻訳 | https://ukagakadreamteam.com/ | `secondary` | `active` | https://github.com/Ukagaka-Dream-Team | 英語圏の伺かポータル。UKADOC 英訳・YAYA 教材・海外向け配布資源を整備。 |
+| `UKG-06-08` | **Shillest Net（親ハブ）** | インフラ・サービス一覧 | https://shillest.net/ | `primary` | `active` | - | C.Ponapalt 氏運営サーバーの親ハブ。ばぐとら研究所・うかどん・うかべん・伺か開発情報検索等を束ねる。 |
+| `UKG-06-09` | **うかどん（Ukadon）** | コミュニティ SNS (Mastodon) | https://ukadon.shillest.net/ | `primary` | `active` | - | 伺か向け Fediverse / Mastodon インスタンス。`#ukagaka` 交流やゴースト連携プラグインの拠点。 |
 
 ## 2. `UKG-07`: Historical Sites, Past Logs & Disappeared Archives
 
@@ -50,6 +54,13 @@ aliases:
 | `UKG-07-01` | **伺かwiki (`atwiki`)** | 旧総合 Wiki・過去ログ倉庫 | https://w.atwiki.jp/ukagakawiki/ | `archive` | `legacy` | https://web.archive.org/web/*/https://w.atwiki.jp/ukagakawiki/ | かつての導入解説・用語集・栞一覧・開発メモの集積地。現行仕様は UKADOC を正とし、歴史的背景や旧資料探索に使用。 |
 | `UKG-07-02` | **Disc-2** | 旧代表ニュース投稿ポータル | http://disc2.s56.xrea.com/ | `archive` | `dead-archived` | https://web.archive.org/web/*/http://disc2.s56.xrea.com/ | 2000 年代〜2010 年代に広く利用された告知ポータル。本体サイトは停止・消失済みのため Wayback Machine で参照。 |
 | `UKG-07-03` | **うさださくら（本家アーカイブ）** | 原初文化・MATERIA 記録 | https://usada.sakura.vg/ | `archive` | `legacy` | https://web.archive.org/web/*/https://usada.sakura.vg/ | 「任意」〜「伺か」黎明期の公式拠点および原初仕様書の記録。 |
+| `UKG-07-04` | **うかべん（伺的ソフトウェア勉強会）** | 開発者向け勉強会・発表資料アーカイブ | https://study.shillest.net/ | `primary` | `legacy` | https://web.archive.org/web/*/https://study.shillest.net/ | 横浜・大阪等で複数回開催された勉強会の公式サイト。タイムテーブル・スライド・音声・ホワイトボード記録等を公開。 |
+
+### Notable External References for Ukaben (`UKG-07-04`)
+
+- 親ハブ・公式導線: `https://shillest.net/`、`https://ssp.shillest.net/`
+- 参加レポート例: Kongmu Web Station（大阪 #4: https://komugi.air-nifty.com/report/2008/11/ukaben-osaka4-023a.html ）、酢ろぐ！（大阪 #5: https://suzulog.air-nifty.com/blog/2009/07/post-8326.html ）、181号 じゆうちょう（横浜/川崎 #7: https://d.hatena.ne.jp/id181/20111012/p1 ）
+- その他、はてなアンテナ（UKAGAKA Aggregator）、Togetter、開発系 Wiki、`ghost-log` 等から参照されている。
 
 ## 3. Archive & Link-Rot Maintenance Protocol
 

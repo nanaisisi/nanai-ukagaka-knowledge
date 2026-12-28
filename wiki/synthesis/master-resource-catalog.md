@@ -12,6 +12,8 @@ status: stable
 sources:
   - id: initial-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
+  - id: shillest-ukaben-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-shillest-and-ukaben-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
   at: "2026-12-28T08:15:00Z"
@@ -41,9 +43,9 @@ aliases:
 | `UKG-02` | ベースウェア（実行基盤） | 9 | [basewares-catalog.md](../sources/basewares-catalog.md) |
 | `UKG-03` | SHIORI（思考エンジン） | 9 | [shiori-engines-catalog.md](../sources/shiori-engines-catalog.md) |
 | `UKG-04` | 拡張モジュール・表現資産 | 7 | [extensions-and-assets-catalog.md](../sources/extensions-and-assets-catalog.md) |
-| `UKG-05` | 開発ツール・テンプレート・AI 支援 | 6 | [dev-tools-and-ai-workflows-catalog.md](../sources/dev-tools-and-ai-workflows-catalog.md) |
-| `UKG-06` | ポータル・配布・検索・コミュニティ | 7 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
-| `UKG-07` | 歴史・文化・消失アーカイブ | 3 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
+| `UKG-05` | 開発ツール・テンプレート・AI 支援 | 7 | [dev-tools-and-ai-workflows-catalog.md](../sources/dev-tools-and-ai-workflows-catalog.md) |
+| `UKG-06` | ポータル・配布・検索・コミュニティ | 9 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
+| `UKG-07` | 歴史・文化・消失アーカイブ | 4 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
 | `UKG-08` | 互換実装・検証観点（`nam` & `nanai-ghost`） | Reference Map | [nam-and-nanai-ghost-spec-reference-map.md](nam-and-nanai-ghost-spec-reference-map.md) |
 
 ## Complete Cross-Domain Table
@@ -102,6 +104,7 @@ aliases:
 | `UKG-05-04` | `UKG-05` | `ukagaka-developer` | https://github.com/ukatech/ukagaka-developer | `primary` | `active` | - |
 | `UKG-05-05` | `UKG-05` | `ukagaka-satori-helper` | https://github.com/earlduant/ukagaka-satori-helper | `secondary` | `active` | - |
 | `UKG-05-06` | `UKG-05` | `ukagaka-doc` MCP サーバー | https://ssp.shillest.net/ukadoc/mcp | `primary` | `active` | - |
+| `UKG-05-07` | `UKG-05` | 伺か開発情報検索 | https://ukadev.shillest.net/ | `primary` | `active` | - |
 | `UKG-06-01` | `UKG-06` | 独立伺か研究施設 ばぐとら研究所 | https://ssp.shillest.net/ | `primary` | `active` | - |
 | `UKG-06-02` | `UKG-06` | ゴーストキャプターさくら | http://buynowforsale.shillest.net/ghosts/ | `secondary` | `active` | - |
 | `UKG-06-03` | `UKG-06` | うかフィード (`feed.ukagaka.net`) | https://feed.ukagaka.net/ | `secondary` | `active` | - |
@@ -109,9 +112,12 @@ aliases:
 | `UKG-06-05` | `UKG-06` | GHOST TOWN | https://ghosttown.mikage.jp/ | `secondary` | `active` | https://web.archive.org/web/*/https://ghosttown.mikage.jp/ |
 | `UKG-06-06` | `UKG-06` | うかろだ。2nd | http://colorbox.saloon.jp/ghost_nar/ | `secondary` | `active` | https://web.archive.org/web/*/http://colorbox.saloon.jp/ghost_nar/ |
 | `UKG-06-07` | `UKG-06` | Ukagaka Dream Team | https://ukagakadreamteam.com/ | `secondary` | `active` | https://github.com/Ukagaka-Dream-Team |
+| `UKG-06-08` | `UKG-06` | Shillest Net（親ハブ） | https://shillest.net/ | `primary` | `active` | - |
+| `UKG-06-09` | `UKG-06` | うかどん（Ukadon） | https://ukadon.shillest.net/ | `primary` | `active` | - |
 | `UKG-07-01` | `UKG-07` | 伺かwiki (`atwiki`) | https://w.atwiki.jp/ukagakawiki/ | `archive` | `legacy` | https://web.archive.org/web/*/https://w.atwiki.jp/ukagakawiki/ |
 | `UKG-07-02` | `UKG-07` | Disc-2 | http://disc2.s56.xrea.com/ | `archive` | `dead-archived` | https://web.archive.org/web/*/http://disc2.s56.xrea.com/ |
 | `UKG-07-03` | `UKG-07` | うさださくら（本家アーカイブ） | https://usada.sakura.vg/ | `archive` | `legacy` | https://web.archive.org/web/*/https://usada.sakura.vg/ |
+| `UKG-07-04` | `UKG-07` | うかべん（伺的ソフトウェア勉強会） | https://study.shillest.net/ | `primary` | `legacy` | https://web.archive.org/web/*/https://study.shillest.net/ |
 
 ## Audit Queue (Next Maintenance Pass)
 

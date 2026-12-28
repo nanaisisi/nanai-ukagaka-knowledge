@@ -12,6 +12,8 @@ status: stable
 sources:
   - id: initial-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
+  - id: shillest-ukaben-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-shillest-and-ukaben-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
   at: "2026-12-28T08:15:00Z"
@@ -33,7 +35,11 @@ aliases:
 
 | Asset | URL | Role |
 | :--- | :--- | :--- |
+| Shillest Net（親ハブ） | https://shillest.net/ | 各種伺かインフラ・サービスのルートハブ |
 | ばぐとら研究所（SSP 公式） | https://ssp.shillest.net/ | 基準ベースウェア SSP の配布元・総合ポータル |
+| 伺か開発情報検索 | https://ukadev.shillest.net/ | 伺か開発資料・Tips・Wiki 横断カスタム検索 |
+| うかどん（Ukadon） | https://ukadon.shillest.net/ | 伺かコミュニティ向け Mastodon インスタンス |
+| うかべん（伺的ソフトウェア勉強会） | https://study.shillest.net/ | 開発者向け勉強会の開催記録・スライド・音声アーカイブ |
 | `ukatech` GitHub Organization | https://github.com/ukatech | 仕様書・SHIORI・ツール群のオープンソース管理組織 |
 | UKADOC (`ukadoc-spec` / `ukadoc-ssp`) | https://ukatech.shillest.net/ukadoc-spec/ | 現行仕様書・SSP ヘルプ（GitHub Markdown 公開） |
 | `ukagaka-doc` MCP | https://ssp.shillest.net/ukadoc/mcp | AI エージェントから一次仕様・各 SHIORI docs を横断検索する MCP サーバー |

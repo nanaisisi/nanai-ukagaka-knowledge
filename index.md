@@ -27,8 +27,8 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | [Basewares Catalog](wiki/sources/basewares-catalog.md) | `UKG-02` | SSP・`ninix-kagari` / `ninixw`・Ikagaka / Cuttlebone・`nam` および歴史的 MATERIA / C.R.O.W. / 偽林檎の目録。 |
 | [SHIORI Engines Catalog](wiki/sources/shiori-engines-catalog.md) | `UKG-03` | 三大 SHIORI（YAYA / 里々 / 華和梨）および次世代実装（Pasta / 蒼空 / 湊）の公式 docs・リポジトリ・選定比較。 |
 | [Extensions & Visual Assets Catalog](wiki/sources/extensions-and-assets-catalog.md) | `UKG-04` | SAORI/1.0・MAKOTO・PLUGIN/2.0 の拡張規格と、シェル（SERIKO / MAYUNA / RGBA PNG）・バルーン仕様目録。 |
-| [Dev Tools & AI Workflows Catalog](wiki/sources/dev-tools-and-ai-workflows-catalog.md) | `UKG-05` | さとりすと2・`kosui`・里々内蔵 Lint・`ukagaka-developer`・`ukagaka-satori-helper`・MCP 運用指針。 |
-| [Portals, Community & Historical Archives](wiki/sources/portals-community-and-archives-catalog.md) | `UKG-06` / `UKG-07` | ばぐとら研究所・ゴーストキャプターさくら・うかフィード・ghost-log・GHOST TOWN・うかろだ。2nd・英語圏・消失アーカイブ。 |
+| [Dev Tools & AI Workflows Catalog](wiki/sources/dev-tools-and-ai-workflows-catalog.md) | `UKG-05` | さとりすと2・`kosui`・里々内蔵 Lint・`ukagaka-developer`・`ukagaka-satori-helper`・MCP・伺か開発情報検索。 |
+| [Portals, Community & Historical Archives](wiki/sources/portals-community-and-archives-catalog.md) | `UKG-06` / `UKG-07` | Shillest Net・ばぐとら研究所・うかどん・うかべん・ゴーストキャプターさくら・うかフィード・ghost-log・GHOST TOWN・うかろだ。2nd・英語圏・消失アーカイブ。 |
 
 ---
 
@@ -45,7 +45,7 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 
 | Synthesis Document | Code / Focus | Highlights |
 | :--- | :--- | :--- |
-| [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md) | `synthesis/catalog` | 全 62 エントリの横断一覧（安定 ID・一次/二次・死活・アーカイブ・次回監査キュー）。 |
+| [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md) | `synthesis/catalog` | 全 66 エントリの横断一覧（安定 ID・一次/二次・死活・アーカイブ・次回監査キュー）。 |
 | [nam & nanai-ghost Spec Reference Map](wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md) | `UKG-08` | 互換ベースウェア実装（`nam`）とマルチベースウェア対応ゴースト制作（`nanai-ghost`）の仕様参照・検証マップ。 |
 
 ---

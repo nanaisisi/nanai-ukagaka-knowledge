@@ -13,6 +13,8 @@ status: stable
 sources:
   - id: initial-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
+  - id: shillest-ukaben-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-shillest-and-ukaben-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
   at: "2026-12-28T08:15:00Z"
@@ -44,6 +46,7 @@ aliases:
 | `UKG-05-04` | **`ukagaka-developer`** | YAYA / 里々 / 華和梨 Phase 9 | https://github.com/ukatech/ukagaka-developer | `primary` | `active` | - | `ukatech` 提供の AI 協調ゴースト開発スキル＆検証スクリプト群（`doctor` / `check-dic` / `check-shell` / `lint` / 試験用 SSP 起動 / `.nar`・Pages 配布支援）。 |
 | `UKG-05-05` | **`ukagaka-satori-helper`** | 里々 (SATORI) | https://github.com/earlduant/ukagaka-satori-helper | `secondary` | `active` | - | 選択肢・メニュー・一覧表示・好感度設計など、里々の発展的処理を支援する第三者スキル（MIT License）。 |
 | `UKG-05-06` | **`ukagaka-doc` MCP サーバー** | 全仕様・主要 SHIORI docs | https://ssp.shillest.net/ukadoc/mcp | `primary` | `active` | - | Streamable HTTP MCP。単一語検索＋`source`（`ukadoc`, `ssp_help`, `yaya_docs`, `satori_docs`, `kawari_docs`, `aosora_wiki`, `minato_docs`, `pasta_docs`）絞り込みで仕様推測を排除。 |
+| `UKG-05-07` | **伺か開発情報検索** | 公式・非公式開発資料全般 | https://ukadev.shillest.net/ | `primary` | `active` | - | `shillest.net` 提供のカスタム検索サービス。仕様書・Tips・Wiki 等の伺か開発情報を横断検索可能。 |
 
 ## 3. Publishing, CI & Authoring Guidelines
 
