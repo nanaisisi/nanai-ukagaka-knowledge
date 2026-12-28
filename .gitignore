@@ -5,10 +5,8 @@ desktop.ini
 .vscode/
 .idea/
 
-# Obsidian local workspace state
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/cache
+# Obsidian local vault config & workspace state
+.obsidian/
 
 # Local scratch & secrets (never commit)
 local/
