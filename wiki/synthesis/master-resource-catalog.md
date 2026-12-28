@@ -16,9 +16,11 @@ sources:
     resource: "/raw/surveys/2026-12-28-shillest-and-ukaben-survey.md"
   - id: gap-fill-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
+  - id: community-ai-tools-mcp-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-community-ai-tools-and-mcp-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
-  at: "2026-12-28T10:30:00Z"
+  at: "2026-12-28T10:55:00Z"
 x-kc-complements:
   - "/wiki/concepts/ukagaka-taxonomy-and-catalog-schema.md"
   - "/wiki/sources/ukadoc-and-ukatech-specifications.md"
@@ -45,7 +47,7 @@ aliases:
 | `UKG-02` | ベースウェア（実行基盤） | 10 | [basewares-catalog.md](../sources/basewares-catalog.md) |
 | `UKG-03` | SHIORI（思考エンジン） | 9 | [shiori-engines-catalog.md](../sources/shiori-engines-catalog.md) |
 | `UKG-04` | 拡張モジュール・表現資産 | 11 | [extensions-and-assets-catalog.md](../sources/extensions-and-assets-catalog.md) |
-| `UKG-05` | 開発ツール・テンプレート・AI 支援 | 10 | [dev-tools-and-ai-workflows-catalog.md](../sources/dev-tools-and-ai-workflows-catalog.md) |
+| `UKG-05` | 開発ツール・テンプレート・AI 支援 | 14 | [dev-tools-and-ai-workflows-catalog.md](../sources/dev-tools-and-ai-workflows-catalog.md) |
 | `UKG-06` | ポータル・配布・検索・コミュニティ | 11 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
 | `UKG-07` | 歴史・文化・消失アーカイブ | 4 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
 | `UKG-08` | 互換実装・検証観点（`nam` & `nanai-ghost`） | Reference Map | [nam-and-nanai-ghost-spec-reference-map.md](nam-and-nanai-ghost-spec-reference-map.md) |
@@ -121,6 +123,10 @@ aliases:
 | `UKG-05-08` | `UKG-05` | Tama / `tamacs` (`YAYA-shiori/tama`) | https://github.com/YAYA-shiori/tama | `primary` | `active` | - |
 | `UKG-05-09` | `UKG-05` | 紺野ややめ (`YAYA-shiori/konnoyayame`) | https://github.com/YAYA-shiori/konnoyayame | `primary` | `active` | - |
 | `UKG-05-10` | `UKG-05` | ポストと狛犬 (`ukatech/POST_and_KOMAINU_V2`) | https://github.com/ukatech/POST_and_KOMAINU_V2 | `primary` | `active` | - |
+| `UKG-05-11` | `UKG-05` | SSP 内蔵 MCP サーバー (`mcp.exe`) | https://ssp.shillest.net/ukadoc/ssphelp/other.html#ssp%E5%86%85%E8%94%B5%E3%81%AEmcp%E3%82%B5%E3%83%BC%E3%83%90 | `primary` | `active` | https://ssp.shillest.net/ukadoc/ssphelp/about-mcp-exe.html |
+| `UKG-05-12` | `UKG-05` | ゴースト検索用リモート MCP | https://buynowforsale.shillest.net/ghosts/mcp | `secondary` | `active` | - |
+| `UKG-05-13` | `UKG-05` | `ukagaka-doc-mcp`（ローカル/セルフホスト版） | https://github.com/finelagusaz/ukagaka-doc-mcp | `secondary` | `active` | - |
+| `UKG-05-14` | `UKG-05` | 公式ドキュメント群 `llms.txt` インデックス | https://ukatech.shillest.net/ukadoc-spec/llms.txt | `primary` | `active` | - |
 | `UKG-06-01` | `UKG-06` | 独立伺か研究施設 ばぐとら研究所 | https://ssp.shillest.net/ | `primary` | `active` | - |
 | `UKG-06-02` | `UKG-06` | ゴーストキャプターさくら | http://buynowforsale.shillest.net/ghosts/ | `secondary` | `active` | - |
 | `UKG-06-03` | `UKG-06` | うかフィード (`feed.ukagaka.net`) | https://feed.ukagaka.net/ | `secondary` | `active` | - |
@@ -139,7 +145,7 @@ aliases:
 
 ## Audit Queue (Next Maintenance Pass)
 
-- 完了済み（2026-12-28）: `UKG-02-09`（偽林檎 / NiseRingo）の DNS 消失確認と `dead-archived` 確定、UKADOC 個別プロトコル URL 補完（FMO / PLUGIN / HEADLINE / MAKOTO / DLL）、`Utatane`・`csaori`・`ssu`・`ukadonyu`・`freeshell Wiki*`・`Tama/tamacs`・代表テンプレート（紺野ややめ / ポストと狛犬）・うかぼーど・伺かアドベントカレンダーの登録。
+- 完了済み（2026-12-28）: `UKG-02-09`（偽林檎 / NiseRingo）の DNS 消失確認と `dead-archived` 確定、UKADOC 個別プロトコル URL 補完（FMO / PLUGIN / HEADLINE / MAKOTO / DLL）、`Utatane`・`csaori`・`ssu`・`ukadonyu`・`freeshell Wiki*`・`Tama/tamacs`・代表テンプレート（紺野ややめ / ポストと狛犬）・うかぼーど・伺かアドベントカレンダー・コミュニティ AI 連携資産（SSP 内蔵 MCP / ゴースト検索 MCP / ローカル版 `ukagaka-doc-mcp` / 公式 docs `llms.txt` 群）の登録。
 - 今後の拡張予定カテゴリ:
   - 音声・OS 連携など追加の定番個別 SAORI（配布元の一次疎通確認付き）の増補。
   - 華和梨・新世代 SHIORI（Pasta / 蒼空 / 湊）のテンプレートゴーストおよび日本語チュートリアルの精選追加。

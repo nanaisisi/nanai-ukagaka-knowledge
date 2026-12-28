@@ -29,7 +29,7 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | [Basewares Catalog](wiki/sources/basewares-catalog.md) | `UKG-02` | SSP・`ninix-kagari` / `ninixw`・`Utatane`・Ikagaka / Cuttlebone・`nam` および歴史的 MATERIA / C.R.O.W. / 偽林檎の目録。 |
 | [SHIORI Engines Catalog](wiki/sources/shiori-engines-catalog.md) | `UKG-03` | 三大 SHIORI（YAYA / 里々 / 華和梨）・次世代実装（Pasta / 蒼空 / 湊）・歴史的系譜（文 / 美坂）の公式 docs・選定比較。 |
 | [Extensions & Visual Assets Catalog](wiki/sources/extensions-and-assets-catalog.md) | `UKG-04` | SAORI/1.0・MAKOTO・PLUGIN/2.0 仕様、`csaori` / `ssu` / `ukadonyu`、シェル・バルーン仕様と `freeshell Wiki*` 目録。 |
-| [Dev Tools & AI Workflows Catalog](wiki/sources/dev-tools-and-ai-workflows-catalog.md) | `UKG-05` | さとりすと2・`kosui`・里々内蔵 Lint・`Tama/tamacs`・公式テンプレート（紺野ややめ / ポストと狛犬）・AI スキル・MCP・伺か開発情報検索。 |
+| [Dev Tools & AI Workflows Catalog](wiki/sources/dev-tools-and-ai-workflows-catalog.md) | `UKG-05` | さとりすと2・`kosui`・里々内蔵 Lint・`Tama/tamacs`・公式テンプレート（紺野ややめ / ポストと狛犬）・AI スキル・MCP（`ukagaka-doc` / SSP 内蔵 / ゴースト検索）・公式 `llms.txt`・伺か開発情報検索。 |
 | [Portals, Community & Historical Archives](wiki/sources/portals-community-and-archives-catalog.md) | `UKG-06` / `UKG-07` | Shillest Net・ばぐとら研究所・うかどん・うかぼーど・伺か Advent Calendar・うかべん・ゴーストキャプターさくら・うかフィード・ghost-log・GHOST TOWN・英語圏・消失アーカイブ。 |
 | [Ukaben Complete Session Catalog (2006–2017)](wiki/sources/ukaben-complete-session-catalog.md) | `UKG-07` | うかべん（`study.shillest.net`）全 19 回（大阪 #0〜#9・横浜 #1〜#9）＋`other/` の書誌メタデータ完全目録。 |
 
@@ -50,7 +50,7 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 
 | Synthesis Document | Code / Focus | Highlights |
 | :--- | :--- | :--- |
-| [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md) | `synthesis/catalog` | 全 82 エントリの横断一覧（安定 ID・一次/二次・死活・アーカイブ・次回監査キュー）。 |
+| [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md) | `synthesis/catalog` | 全 86 エントリの横断一覧（安定 ID・一次/二次・死活・アーカイブ・次回監査キュー）。 |
 | [nam & nanai-ghost Spec Reference Map](wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md) | `UKG-08` | 互換ベースウェア実装（`nam`）とマルチベースウェア対応ゴースト制作（`nanai-ghost`）の仕様参照・検証マップ。 |
 | [Ukaben (study.shillest.net) Thematic Knowledge Hub](wiki/synthesis/ukaben-study-knowledge-hub.md) | `synthesis/hub` | うかべん全 19 回（2006–2017）の講演資料群を 6 知識クラスタ × `UKG-01`〜`UKG-08` 逆引きへ再編成したハブ索引。 |
 

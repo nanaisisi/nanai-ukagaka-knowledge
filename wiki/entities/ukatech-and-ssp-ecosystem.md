@@ -14,9 +14,11 @@ sources:
     resource: "/raw/surveys/2026-12-28-initial-web-and-skill-survey.md"
   - id: shillest-ukaben-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-shillest-and-ukaben-survey.md"
+  - id: community-ai-tools-mcp-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-community-ai-tools-and-mcp-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
-  at: "2026-12-28T08:15:00Z"
+  at: "2026-12-28T10:55:00Z"
 x-kc-complements:
   - "/wiki/sources/ukadoc-and-ukatech-specifications.md"
   - "/wiki/sources/shiori-engines-catalog.md"
@@ -41,8 +43,10 @@ aliases:
 | うかどん（Ukadon） | https://ukadon.shillest.net/ | 伺かコミュニティ向け Mastodon インスタンス |
 | うかべん（伺的ソフトウェア勉強会） | https://study.shillest.net/ | 開発者向け勉強会の開催記録・スライド・音声アーカイブ |
 | `ukatech` GitHub Organization | https://github.com/ukatech | 仕様書・SHIORI・ツール群のオープンソース管理組織 |
-| UKADOC (`ukadoc-spec` / `ukadoc-ssp`) | https://ukatech.shillest.net/ukadoc-spec/ | 現行仕様書・SSP ヘルプ（GitHub Markdown 公開） |
-| `ukagaka-doc` MCP | https://ssp.shillest.net/ukadoc/mcp | AI エージェントから一次仕様・各 SHIORI docs を横断検索する MCP サーバー |
+| UKADOC (`ukadoc-spec` / `ukadoc-ssp`) | https://ukatech.shillest.net/ukadoc-spec/ | 現行仕様書・SSP ヘルプ（GitHub Markdown 公開・`llms.txt` 対応） |
+| `ukagaka-doc` MCP | https://ssp.shillest.net/ukadoc/mcp | AI エージェントから一次仕様・各 SHIORI docs を横断検索するリモート MCP サーバー |
+| SSP 内蔵 MCP サーバー (`mcp.exe`) | https://ssp.shillest.net/ukadoc/ssphelp/other.html#ssp%E5%86%85%E8%94%B5%E3%81%AEmcp%E3%82%B5%E3%83%BC%E3%83%90 | SSP 同梱の `data\mcp.exe` 経由で AI クライアントから稼働中 SSP を制御する MCP 連携機能 |
+| ゴースト検索用リモート MCP | https://buynowforsale.shillest.net/ghosts/mcp | ゴーストキャプターさくら相当のゴースト検索を AI から利用するリモート MCP |
 | 里々 / 華和梨 公式保守 | https://github.com/ukatech/satoriya-shiori / https://github.com/ukatech/kawari | `satori-docs`・`kawari-docs` を含む本体・文書保守 |
 | `metainfo-standard` | https://github.com/ukatech/metainfo-standard | `.ukagaka/` メタ情報標準規格 |
 | `ukagaka-developer` | https://github.com/ukatech/ukagaka-developer | AI 協調制作スキル＆検証スクリプト群 |

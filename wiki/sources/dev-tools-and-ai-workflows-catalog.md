@@ -17,9 +17,11 @@ sources:
     resource: "/raw/surveys/2026-12-28-shillest-and-ukaben-survey.md"
   - id: gap-fill-survey-2026-12-28
     resource: "/raw/surveys/2026-12-28-gap-fill-specs-tools-and-entities-survey.md"
+  - id: community-ai-tools-mcp-survey-2026-12-28
+    resource: "/raw/surveys/2026-12-28-community-ai-tools-and-mcp-survey.md"
 generated:
   by: knowledge-compiler/gemini-neon
-  at: "2026-12-28T10:20:00Z"
+  at: "2026-12-28T10:55:00Z"
 x-kc-complements:
   - "/wiki/sources/shiori-engines-catalog.md"
   - "/wiki/entities/ukatech-and-ssp-ecosystem.md"
@@ -59,6 +61,26 @@ aliases:
 | `UKG-05-05` | **`ukagaka-satori-helper`** | 里々 (SATORI) | https://github.com/earlduant/ukagaka-satori-helper | `secondary` | `active` | - | 選択肢・メニュー・一覧表示・好感度設計など、里々の発展的処理を支援する第三者スキル（MIT License）。 |
 | `UKG-05-06` | **`ukagaka-doc` MCP サーバー** | 全仕様・主要 SHIORI docs | https://ssp.shillest.net/ukadoc/mcp | `primary` | `active` | - | Streamable HTTP MCP。単一語検索＋`source`（`ukadoc`, `ssp_help`, `yaya_docs`, `satori_docs`, `kawari_docs`, `aosora_wiki`, `minato_docs`, `pasta_docs`）絞り込みで仕様推測を排除。 |
 | `UKG-05-07` | **伺か開発情報検索** | 公式・非公式開発資料全般 | https://ukadev.shillest.net/ | `primary` | `active` | - | `shillest.net` 提供のカスタム検索サービス。仕様書・Tips・Wiki 等の伺か開発情報を横断検索可能。 |
+| `UKG-05-11` | **SSP 内蔵 MCP サーバー (`mcp.exe`)** | 稼働中 SSP / ゴースト制御 | https://ssp.shillest.net/ukadoc/ssphelp/other.html#ssp%E5%86%85%E8%94%B5%E3%81%AEmcp%E3%82%B5%E3%83%BC%E3%83%90 | `primary` | `active` | https://ssp.shillest.net/ukadoc/ssphelp/about-mcp-exe.html | SSP 同梱の `data\mcp.exe`（SSP MCP Relay）が AI クライアントの stdio MCP とローカル SSP（`127.0.0.1:9801`）を中継し、ゴースト操作・さくらスクリプト実行・状態/ログ参照を行う。 |
+| `UKG-05-12` | **ゴースト検索用リモート MCP** | ゴースト検索（ゴーストキャプターさくら） | https://buynowforsale.shillest.net/ghosts/mcp | `secondary` | `active` | - | Streamable HTTP リモート MCP。ゴーストキャプターさくら（`UKG-06-02`）相当のゴースト検索を AI クライアントから直接実行可能。 |
+| `UKG-05-13` | **`ukagaka-doc-mcp`（ローカル/セルフホスト版）** | 全仕様・主要 SHIORI docs | https://github.com/finelagusaz/ukagaka-doc-mcp | `secondary` | `active` | - | UKADOC・SSP ヘルプ・YAYA/里々/華和梨/蒼空/湊/Pasta docs スナップショット同梱 MCP。`npx ukagaka-doc-mcp` の stdio モードでオフライン実行でき、`--http` モードも提供。 |
+| `UKG-05-14` | **公式ドキュメント群 `llms.txt` インデックス** | UKADOC / SSP / YAYA / 里々 / 華和梨 | https://ukatech.shillest.net/ukadoc-spec/llms.txt | `primary` | `active` | - | AI エージェント向けに 1 項目 1 ファイル Markdown 構成と探索指針を案内する公式 `llms.txt` 群（詳細は下記一覧）。 |
+
+### Verified `llms.txt` Endpoints (2026-12-28)
+
+- **UKADOC（SSP 公式仕様書）**: https://ukatech.shillest.net/ukadoc-spec/llms.txt
+- **SSP ヘルプ**: https://ukatech.shillest.net/ukadoc-ssp/llms.txt
+- **YAYA docs**: https://yaya-shiori.github.io/yaya-docs/llms.txt
+- **里々 docs**: https://ukatech.shillest.net/satori-docs/llms.txt
+- **華和梨 docs**: https://ukatech.shillest.net/kawari-docs/llms.txt
+
+### Role Division: Community AI Tools vs. This Knowledge Vault
+
+| Layer | Representative Assets | Primary Strength & Audience |
+| :--- | :--- | :--- |
+| **Action / Execution Layer** | `ukagaka-developer`、`ukagaka-satori-helper`、SSP 内蔵 MCP | 一般ゴースト制作者の辞書執筆・静的検査・試験用 SSP 検証・`.nar` 配布および稼働中 SSP 制御。 |
+| **Live Spec Lookup Layer** | `ukagaka-doc` MCP（リモート/ローカル）、各公式 `llms.txt` | 推測ゼロでの最新仕様条項・タグ・イベント・SHIORI 関数の逐次参照。 |
+| **Map / Synthesis / Preservation Layer** | 本 Vault（`nanai-ukagaka-knowledge`） | ベースウェア実装者・互換検証者（`nam` / `nanai-ghost`）と長期研究向けの全体地図・互換罠・歴史的背景・リンク死活/アーカイブ保全。 |
 
 ## 4. Publishing, CI & Authoring Guidelines
 

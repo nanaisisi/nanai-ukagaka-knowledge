@@ -24,9 +24,16 @@ status: stable
 
 | Axis | Included | Excluded |
 | :--- | :--- | :--- |
-| Public Technical Specs & Tools | UKADOC、SSP、各種 SHIORI、ベースウェア、SAORI/MAKOTO/PLUGIN、開発ツール、MCP/スキル | プライベート環境固有のローカルパス・認証情報・非公開メモ |
+| Public Technical Specs & Tools | UKADOC、SSP、各種 SHIORI、ベースウェア、SAORI/MAKOTO/PLUGIN、開発ツール、MCP/スキル、`llms.txt` | プライベート環境固有のローカルパス・認証情報・非公開メモ |
 | Community & Historical Records | ポータル、検索・更新フィード、英語圏コミュニティ、歴史的ベースウェア・過去ログ・Wayback 案内 | 個別ゴーストの台詞・画像・辞書の無断転載や網羅的レビュー |
 | Implementation Reference (`UKG-08`) | `nam` / `nanai-ghost` に共通する公開可能な仕様参照マトリクスと互換検証観点 | 非公開リポジトリの内部運用・個人端末インベントリ |
+
+## Positioning vs. Community AI Tools
+
+一般のゴースト制作者（SSP 上で YAYA / 里々 / 華和梨のゴーストを制作する層）の実制作は、コミュニティ提供の AI ツール群（`ukagaka-developer`・`ukagaka-satori-helper`・`ukagaka-doc` MCP・SSP 内蔵 MCP・各公式 `llms.txt`）と公式テンプレートで完結する。本 Vault はそれらと競合するのではなく、以下のように役割を分担する。
+
+- **コミュニティ製 AI ツール群（Action / Live Lookup 層）**: SSP 前提の辞書執筆・静的検査・実機検証・最新仕様の逐次検索・稼働中 SSP 操作を担う。
+- **本 Vault（Map / Synthesis / Preservation 層）**: **所有者自身の長期知識基盤**および**ベースウェア実装者・マルチベースウェア検証者（`nam` / `nanai-ghost` 等）向けリファレンス**に軸足を置き、エコシステム全体地図・仕様境界と互換罠・歴史的背景（うかべん等）・リンク死活とアーカイブ保全を維持する。
 
 ## Open Maintenance Theses
 
