@@ -47,6 +47,7 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | :--- | :--- | :--- |
 | [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md) | `synthesis/catalog` | 全 66 エントリの横断一覧（安定 ID・一次/二次・死活・アーカイブ・次回監査キュー）。 |
 | [nam & nanai-ghost Spec Reference Map](wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md) | `UKG-08` | 互換ベースウェア実装（`nam`）とマルチベースウェア対応ゴースト制作（`nanai-ghost`）の仕様参照・検証マップ。 |
+| [Ukaben (study.shillest.net) Thematic Knowledge Hub](wiki/synthesis/ukaben-study-knowledge-hub.md) | `synthesis/hub` | うかべん（2007–2017）の講演資料群を 6 知識クラスタ × `UKG-01`〜`UKG-08` 逆引きへ再編成したハブ索引。 |
 
 ---
 

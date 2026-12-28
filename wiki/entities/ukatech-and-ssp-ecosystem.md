@@ -58,3 +58,4 @@ aliases:
 - [UKG-02: Basewares Catalog](../sources/basewares-catalog.md)
 - [UKG-03: SHIORI Engines Catalog](../sources/shiori-engines-catalog.md)
 - [UKG-05: Dev Tools & AI Workflows Catalog](../sources/dev-tools-and-ai-workflows-catalog.md)
+- [Ukaben (study.shillest.net) Thematic Knowledge Hub](../synthesis/ukaben-study-knowledge-hub.md)

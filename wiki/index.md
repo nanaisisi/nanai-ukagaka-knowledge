@@ -25,3 +25,4 @@ Compiled knowledge directory for this OKF v0.3 bundle (see [Master Index](../ind
 
 - [Master Resource Catalog (Ukagaka Knowledge Directory)](synthesis/master-resource-catalog.md)
 - [UKG-08: nam & nanai-ghost Specification Reference & Verification Map](synthesis/nam-and-nanai-ghost-spec-reference-map.md)
+- [Ukaben (study.shillest.net) Thematic Knowledge Hub](synthesis/ukaben-study-knowledge-hub.md)
