@@ -40,7 +40,7 @@ aliases:
 - **Companion Spec Mirrors**:
   - `doc-nam-spec`: https://github.com/nanaisisi/doc-nam-spec（`main` / `v0.2.2` = リリース版独自仕様、`dev` = 開発中仕様）
   - `doc-ssp-inferred-spec`: https://github.com/nanaisisi/doc-ssp-inferred-spec（旧名 `doc-ssp-spec`。公式 `ukadoc-spec` / `ukadoc-ssp` 未記載挙動の実機検証・推測メモ。非公式）
-- **Catalog IDs**: `UKG-02-06` (`nam`), `UKG-02-13` (Scoop Bucket)
+- **Catalog ID**: `UKG-02-06` (`nam`; Scoop Bucket は本体配布チャネルとして本ノートに記載)
 
 `nanai-android-mascot`（`nam`）は、レガシーな C++ SHIORI DLL・さくらスクリプト・SERIKO・バルーン・`.nar` エコシステムを現代の **Windows および Android** 上で動作させる、SSP 互換ファーストの伺かマスコットベースウェアである。
 

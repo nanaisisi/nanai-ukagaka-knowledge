@@ -20,6 +20,8 @@ sources:
     resource: "/raw/surveys/2026-12-28-community-ai-tools-and-mcp-survey.md"
   - id: nam-absorption-2026-12-29
     resource: "/raw/surveys/2026-12-29-nam-ecosystem-and-baseware-plans-absorption.md"
+  - id: baseware-expansion-audit-2026-12-29
+    resource: "/raw/surveys/2026-12-29-baseware-catalog-expansion-and-ukg-02-13-audit.md"
 generated:
   by: knowledge-compiler/gemini-neon
   at: "2026-12-28T10:55:00Z"
@@ -46,7 +48,7 @@ aliases:
 | Code | Domain | Registered Entries | Detail Note |
 | :--- | :--- | :--- | :--- |
 | `UKG-01` | コア仕様・プロトコル・設定ファイル | 27 | [ukadoc-and-ukatech-specifications.md](../sources/ukadoc-and-ukatech-specifications.md) |
-| `UKG-02` | ベースウェア（実行基盤） | 13 | [basewares-catalog.md](../sources/basewares-catalog.md) |
+| `UKG-02` | ベースウェア（実行基盤） | 18 | [basewares-catalog.md](../sources/basewares-catalog.md) |
 | `UKG-03` | SHIORI（思考エンジン） | 9 | [shiori-engines-catalog.md](../sources/shiori-engines-catalog.md) |
 | `UKG-04` | 拡張モジュール・表現資産 | 11 | [extensions-and-assets-catalog.md](../sources/extensions-and-assets-catalog.md) |
 | `UKG-05` | 開発ツール・テンプレート・AI 支援 | 15 | [dev-tools-and-ai-workflows-catalog.md](../sources/dev-tools-and-ai-workflows-catalog.md) |
@@ -90,14 +92,19 @@ aliases:
 | `UKG-02-03` | `UKG-02` | ninixw | https://github.com/Tatakinov/ninixw | `primary` | `active` | - |
 | `UKG-02-04` | `UKG-02` | Ikagaka (`Ikagaka.js`) | https://github.com/Ikagaka | `primary` | `maintenance` | https://ikagaka.github.io/Ikagaka.demo/ |
 | `UKG-02-05` | `UKG-02` | Cuttlebone | https://github.com/Ikagaka/cuttlebone | `primary` | `maintenance` | - |
-| `UKG-02-06` | `UKG-02` | `nanai-android-mascot` (`nam`) | https://github.com/nanaisisi/nanai-android-mascot | `primary` | `active` | https://github.com/nanaisisi/nanai-android-mascot-scoop-bucket |
+| `UKG-02-06` | `UKG-02` | `nanai-android-mascot` (`nam`) | https://github.com/nanaisisi/nanai-android-mascot | `primary` | `active` | - |
 | `UKG-02-07` | `UKG-02` | MATERIA（うさださくら） | https://usada.sakura.vg/ | `archive` | `legacy` | https://web.archive.org/web/*/https://usada.sakura.vg/ |
 | `UKG-02-08` | `UKG-02` | C.R.O.W. (`crow`) | http://crow.aqrs.jp/ | `archive` | `legacy` | https://web.archive.org/web/*/http://crow.aqrs.jp/ |
 | `UKG-02-09` | `UKG-02` | 偽林檎（NiseRingo） | http://www.ps.sakura.ne.jp/~phonohawk/ | `archive` | `dead-archived` | https://web.archive.org/web/*/http://www.ps.sakura.ne.jp/~phonohawk/ |
 | `UKG-02-10` | `UKG-02` | Utatane（転寝） | https://github.com/opera7133/Utatane | `primary` | `active` | https://dl.wmsci.com/utatane/ |
 | `UKG-02-11` | `UKG-02` | Engawa (`ukagaka-irono/Engawa`) | https://github.com/ukagaka-irono/Engawa | `primary` | `active` | - |
 | `UKG-02-12` | `UKG-02` | pono-droid (`ukagaka-irono/pono-droid`) | https://github.com/ukagaka-irono/pono-droid | `primary` | `active` | - |
-| `UKG-02-13` | `UKG-02` | `nanai-android-mascot` Scoop Bucket | https://github.com/nanaisisi/nanai-android-mascot-scoop-bucket | `primary` | `active` | - |
+| `UKG-02-14` | `UKG-02` | YASSP (`cronfox/YASSP`) | https://github.com/cronfox/YASSP | `primary` | `active` | - |
+| `UKG-02-15` | `UKG-02` | Ourin（桜鈴） (`eightman999/Ourin`) | https://github.com/eightman999/Ourin | `primary` | `active` | - |
+| `UKG-02-16` | `UKG-02` | Sumika（住処） (`Heyuri/Sumika`) | https://github.com/Heyuri/Sumika | `primary` | `active` | - |
+| `UKG-02-17` | `UKG-02` | UKA-droid | https://play.google.com/store/apps/details?id=com.hiro.ukadroid | `primary` | `active` | - |
+| `UKG-02-18` | `UKG-02` | Nanidroid | https://play.google.com/store/apps/details?id=com.cattailsw.nanidroid | `primary` | `maintenance` | - |
+| `UKG-02-19` | `UKG-02` | areka (`ekicyou/areka`) | https://github.com/ekicyou/areka | `primary` | `active` | - |
 | `UKG-03-01` | `UKG-03` | YAYA (`yaya-shiori` / `yaya-docs`) | https://yaya-shiori.github.io/yaya-docs/ | `primary` | `active` | https://github.com/YAYA-shiori/yaya-shiori |
 | `UKG-03-02` | `UKG-03` | YAYA システム辞書 (`yaya-dic`) | https://github.com/YAYA-shiori/yaya-dic | `primary` | `active` | - |
 | `UKG-03-03` | `UKG-03` | 里々 (`satoriya-shiori` / `satori-docs`) | https://ukatech.shillest.net/satori-docs/ | `primary` | `active` | https://github.com/ukatech/satoriya-shiori |
@@ -151,6 +158,7 @@ aliases:
 
 ## Audit Queue (Next Maintenance Pass)
 
+- 完了済み（2026-12-29）: `UKG-02` のクロスプラットフォーム・非 SSP 互換ベースウェア拡充（`UKG-02-14` YASSP、`UKG-02-15` Ourin、`UKG-02-16` Sumika、`UKG-02-17` UKA-droid、`UKG-02-18` Nanidroid、`UKG-02-19` areka を追加）および `UKG-02-13`（`nanai-android-mascot Scoop Bucket`）の誤分類・重複登録廃止（欠番化・`UKG-02-06` 側配布情報へ統合）。
 - 完了済み（2026-12-28）: `UKG-02-09`（偽林檎 / NiseRingo）の DNS 消失確認と `dead-archived` 確定、UKADOC 個別プロトコル URL 補完（FMO / PLUGIN / HEADLINE / MAKOTO / DLL）、`Utatane`・`csaori`・`ssu`・`ukadonyu`・`freeshell Wiki*`・`Tama/tamacs`・代表テンプレート（紺野ややめ / ポストと狛犬）・うかぼーど・伺かアドベントカレンダー・コミュニティ AI 連携資産（SSP 内蔵 MCP / ゴースト検索 MCP / ローカル版 `ukagaka-doc-mcp` / 公式 docs `llms.txt` 群）の登録。
 - 今後の拡張予定カテゴリ:
   - 音声・OS 連携など追加の定番個別 SAORI（配布元の一次疎通確認付き）の増補。

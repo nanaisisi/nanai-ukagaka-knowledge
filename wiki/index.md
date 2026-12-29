@@ -26,7 +26,7 @@ Compiled knowledge directory for this OKF v0.3 bundle (see [Master Index](../ind
 - [Ukagaka Tech Team (ukatech) & SSP Ecosystem](entities/ukatech-and-ssp-ecosystem.md)
 - [Ukagaka Dream Team](entities/ukagaka-dream-team.md)
 - [YAYA SHIORI Project (YAYA-shiori)](entities/yaya-shiori-project.md)
-- [Cross-Platform Baseware Projects (ninix, Ikagaka, Utatane, nam)](entities/cross-platform-baseware-projects.md)
+- [Cross-Platform & Alternative Baseware Projects](entities/cross-platform-baseware-projects.md)
 - [nanai-android-mascot (nam)](entities/nanai-android-mascot.md)
 - [nanai-ghost](entities/nanai-ghost.md)
 
