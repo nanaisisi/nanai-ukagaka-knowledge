@@ -33,7 +33,7 @@ x-kc-complements:
   - "/wiki/sources/extensions-and-assets-catalog.md"
   - "/wiki/sources/dev-tools-and-ai-workflows-catalog.md"
   - "/wiki/sources/portals-community-and-archives-catalog.md"
-  - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
+  - "/wiki/synthesis/cross-baseware-spec-reference-map.md"
 aliases:
   - "伺か資料マスター目録"
   - "全資料一覧"
@@ -54,7 +54,7 @@ aliases:
 | `UKG-05` | 開発ツール・テンプレート・AI 支援 | 15 | [dev-tools-and-ai-workflows-catalog.md](../sources/dev-tools-and-ai-workflows-catalog.md) |
 | `UKG-06` | ポータル・配布・検索・コミュニティ | 11 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
 | `UKG-07` | 歴史・文化・消失アーカイブ | 4 | [portals-community-and-archives-catalog.md](../sources/portals-community-and-archives-catalog.md) |
-| `UKG-08` | 互換実装・検証観点（`nam` & `nanai-ghost`） | Reference Map | [nam-and-nanai-ghost-spec-reference-map.md](nam-and-nanai-ghost-spec-reference-map.md) |
+| `UKG-08` | 互換実装・検証観点 | Reference Map | [cross-baseware-spec-reference-map.md](cross-baseware-spec-reference-map.md) |
 
 ## Complete Cross-Domain Table
 
@@ -168,6 +168,5 @@ aliases:
 ## Related Notes
 
 - [Ukagaka Taxonomy & Catalog Schema](../concepts/ukagaka-taxonomy-and-catalog-schema.md)
-- [nam & nanai-ghost Spec Reference Map](nam-and-nanai-ghost-spec-reference-map.md)
-- [Ukagaka Baseware Expansion Plan](ukagaka-baseware-expansion-plan.md)
+- [Cross-Baseware Spec Reference Map](cross-baseware-spec-reference-map.md)
 - [Ukaben (study.shillest.net) Thematic Knowledge Hub](ukaben-study-knowledge-hub.md)

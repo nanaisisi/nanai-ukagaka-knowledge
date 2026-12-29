@@ -25,7 +25,7 @@ x-kc-complements:
   - "/wiki/sources/portals-community-and-archives-catalog.md"
   - "/wiki/entities/ukatech-and-ssp-ecosystem.md"
   - "/wiki/synthesis/master-resource-catalog.md"
-  - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
+  - "/wiki/synthesis/cross-baseware-spec-reference-map.md"
 aliases:
   - "うかべん知識ハブ"
   - "study.shillest.net テーマ別索引"
@@ -133,7 +133,7 @@ flowchart LR
 
 1. **仕様の正本は必ず現行 `UKG-01` で裏取りする**: 本アーカイブは 2006〜2017 年時点の SSP・SHIORI・OS 環境を前提とするため、具体的なタグ・設定項目・文字コード・配布手順は [UKADOC & ukatech Specifications](../sources/ukadoc-and-ukatech-specifications.md) を正とする。
 2. **時代依存ツールは現代スタックへ読み替える**: SVN → Git/GitHub、PNA 手動合成 → 32bit RGBA PNG、旧手動チェック → `satori.dll` Lint / `kosui --check` / `ukagaka-developer` へ置き換えて原則のみを抽出する。
-3. **普遍価値の高い領域を優先参照する**: UI/UX（バルーン・サーフェス視認性）、トーク・資料運用、SHIORI 言語論、著作権・無ライセンス問題、歴史的経緯は現代の制作や互換ベースウェア設計（[UKG-08](nam-and-nanai-ghost-spec-reference-map.md)）でも直接活きる。
+3. **普遍価値の高い領域を優先参照する**: UI/UX（バルーン・サーフェス視認性）、トーク・資料運用、SHIORI 言語論、著作権・無ライセンス問題、歴史的経緯は現代の制作や互換ベースウェア設計（[UKG-08](cross-baseware-spec-reference-map.md)）でも直接活きる。
 
 ## Related Notes
 
@@ -141,4 +141,4 @@ flowchart LR
 - [UKG-06 & UKG-07: Portals, Community & Historical Archives](../sources/portals-community-and-archives-catalog.md)
 - [Ukagaka Tech Team (ukatech) & SSP Ecosystem](../entities/ukatech-and-ssp-ecosystem.md)
 - [Master Resource Catalog](master-resource-catalog.md)
-- [UKG-08: nam & nanai-ghost Spec Reference Map](nam-and-nanai-ghost-spec-reference-map.md)
+- [UKG-08: Cross-Baseware Spec Reference Map](cross-baseware-spec-reference-map.md)

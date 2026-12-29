@@ -24,9 +24,7 @@ generated:
 x-kc-complements:
   - "/wiki/sources/basewares-catalog.md"
   - "/wiki/concepts/ukagaka-cross-baseware-compatibility-pitfalls.md"
-  - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
-  - "/wiki/entities/nanai-android-mascot.md"
-  - "/wiki/synthesis/ukagaka-baseware-expansion-plan.md"
+  - "/wiki/synthesis/cross-baseware-spec-reference-map.md"
 aliases:
   - "Cross-Platform Baseware Projects (ninix, Ikagaka, Utatane, nam)"
   - "クロスプラットフォーム互換ベースウェア群"
@@ -67,7 +65,7 @@ aliases:
 | **`UKA-droid`** | Android | https://play.google.com/store/apps/details?id=com.hiro.ukadroid | `UKG-02-17` | ばぐとら研究所掲載の Android 向け互換ベースウェア。オーバーレイ常駐・`.nar` インポート・ML Kit オンデバイス翻訳に対応。 |
 | **`Nanidroid`** | Android | https://play.google.com/store/apps/details?id=com.cattailsw.nanidroid | `UKG-02-18` | ばぐとら研究所掲載の老舗 Android 向け互換ベースウェア。モバイル展開の先駆け的存在。 |
 | **`pono-droid`** (`ukagaka-irono/pono-droid`) | Android (Kotlin ネイティブ) | https://github.com/ukagaka-irono/pono-droid | `UKG-02-12` | `Engawa` 同作者による Android 向け Kotlin ネイティブ互換ベースウェア（Apache-2.0）。 |
-| **`nanai-android-mascot` (`nam`)** | Android / Windows (Rust + Tauri v2 + WASM) | https://github.com/nanaisisi/nanai-android-mascot | `UKG-02-06` | SSP 互換ファーストを掲げ、静的リンク SHIORI・DLL プロキシ隔離・Canvas 2D でモバイル/デスクトップ両対応を目指す実装（詳細: [nanai-android-mascot](nanai-android-mascot.md)）。 |
+| **`nanai-android-mascot` (`nam`)** | Android / Windows (Rust + Tauri v2 + WASM) | https://github.com/nanaisisi/nanai-android-mascot | `UKG-02-06` | SSP 互換ファーストを掲げ、静的リンク SHIORI・DLL プロキシ隔離・Canvas 2D でモバイル/デスクトップ両対応を目指す実装（開発設計詳細は [nanai-ukagaka-dev-knowledge](https://github.com/nanaisisi/nanai-ukagaka-dev-knowledge) を参照）。 |
 
 ## 5. Compatibility Layers, Historical Rebuilds & Spiritual Successors
 
@@ -89,6 +87,5 @@ aliases:
 - [UKG-02: Basewares Catalog](../sources/basewares-catalog.md)
 - [Cross-Baseware Compatibility Pitfalls](../concepts/ukagaka-cross-baseware-compatibility-pitfalls.md)
 - [ukatech & SSP Ecosystem](ukatech-and-ssp-ecosystem.md)
-- [nanai-android-mascot (nam)](nanai-android-mascot.md)
-- [UKG-08: nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)
-- [Ukagaka Baseware Expansion Plan](../synthesis/ukagaka-baseware-expansion-plan.md)
+- [UKG-08: Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md)
+- [SHIORI Out-of-Process Helper & stdio Pipe IPC](../concepts/shiori-out-of-process-stdio-ipc.md)

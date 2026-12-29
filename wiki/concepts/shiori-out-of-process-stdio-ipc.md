@@ -1,7 +1,7 @@
 ---
 title: "SHIORI Out-of-Process Helper & stdio Pipe IPC"
 type: concept
-description: "Windows DLL 間の CRT ヒープ不一致問題をめぐる 2 つの解法（呼び出し側アロケータ注入 C ABI と別プロセス stdio パイプ通信）の比較、レイテンシ評価、および nam への適用整理。"
+description: "Windows DLL 間の CRT ヒープ不一致問題をめぐる 2 つの解法（呼び出し側アロケータ注入 C ABI と別プロセス stdio パイプ通信）の比較、レイテンシ評価、および互換ベースウェア実装時の注意点。"
 created: "2026-12-29"
 updated: "2026-12-29"
 tags:
@@ -17,10 +17,10 @@ generated:
   by: knowledge-compiler/gemini-neon
   at: "2026-12-29T01:30:00Z"
 x-kc-complements:
-  - "/wiki/entities/nanai-android-mascot.md"
-  - "/wiki/concepts/nam-and-ghost-ecosystem-architecture.md"
   - "/wiki/concepts/ukagaka-cross-baseware-compatibility-pitfalls.md"
   - "/wiki/sources/shiori-engines-catalog.md"
+  - "/wiki/entities/cross-platform-baseware-projects.md"
+  - "/wiki/synthesis/cross-baseware-spec-reference-map.md"
 aliases:
   - "SHIORI Helper stdio IPC"
   - "SHIORI 別プロセス・パイプ通信設計"
@@ -46,8 +46,8 @@ Linux（`glibc` 等）・macOS（`libSystem`）・Android（`Bionic`）では OS
 
 ```mermaid
 flowchart LR
-    Baseware["Baseware (nam / SSP)\n64-bit / Rust / Cross-Platform"]
-    Helper["Out-of-Process Helper\n(e.g. nam-shiori-host / SHIOLINK)"]
+    Baseware["Baseware (64-bit / Rust / Cross-Platform)"]
+    Helper["Out-of-Process Helper\n(e.g. areka-shiori-host / nam-shiori-host / SHIOLINK)"]
     DLL["Legacy SHIORI / SAORI DLL\n(x86 / x64 / ARM64 / Arbitrary CRT)"]
 
     Baseware -->|"Anonymous Pipe (stdin)\nLength-prefixed Bytes"| Helper
@@ -62,7 +62,7 @@ flowchart LR
 
 ## Two Approaches Compared
 
-| Axis | Approach A: 呼び出し側 `malloc` 注入 C ABI（`SHIORI4` 案） | Approach B: 別プロセス＋`stdio` パイプ（helper / `nam-shiori-host`） |
+| Axis | Approach A: 呼び出し側 `malloc` 注入 C ABI（`SHIORI4` 案） | Approach B: 別プロセス＋`stdio` パイプ（helper / out-of-process host） |
 | :--- | :--- | :--- |
 | CRT 不一致対策 | ベースウェア側が確保関数ポインタを渡し、確保・解放のヒープを一致させる | プロセス境界で完全分離（各自のヒープで完結） |
 | レイテンシ | 関数呼び出しのみ（ナノ秒〜サブマイクロ秒）で最速 | 常駐パイプで往復数十マイクロ秒オーダー（通常会話・`OnSecondChange` ではほぼ無視可） |
@@ -75,12 +75,12 @@ flowchart LR
 - **通常イベント（会話・`OnSecondChange` 等）**: helper を 1 リクエストごとに起動せず **常駐プロセス＋永続パイプ** とすれば、パイプ I/O 往復は数十マイクロ秒程度であり、描画やスクリプト評価に比べて体感差はほぼ出ない。
 - **高頻度呼び出し（`Bad Apple!!` の 30fps+ 制御・高頻度 SAORI 等）**: 毎フレーム複数回の同期 IPC を挟むとコンテキストスイッチとシリアライズが効いてくるため、インプロセス実行（静的リンク等）が有利になる。
 
-## Alignment with `nam` (`nanai-android-mascot`)
+## Hybrid Execution Patterns in Modern Basewares
 
-[nanai-android-mascot (`nam`)](../entities/nanai-android-mascot.md) のハイブリッド実行戦略は、2 アプローチの長所を使い分ける構成となっている（全体像は [nam & nanai-ghost Ecosystem Architecture](nam-and-ghost-ecosystem-architecture.md) を参照）。
+現代の 64-bit / クロスプラットフォーム互換ベースウェアでは、上記 2 アプローチの長所を使い分けるハイブリッド構成が実務解として採用されている。
 
-- **性能・クロスプラットフォーム重視の主要 SHIORI**（`satoriya` / `yaya` / `kawari` / `pasta_shiori`）: `cc`/NDK による **静的リンク（インプロセス）** で CRT 不一致と IPC オーバーヘッドの双方を回避。
-- **互換性・安全隔離が必要な Windows レガシー DLL**: **`crates/nam-shiori-host`**（x86 / x64 / ARM64 対応アウトオブプロセスプロキシ）で別プロセス隔離。
+- **性能・クロスプラットフォーム重視の主要オープンソース SHIORI**（`yaya` / `satoriya` / `kawari` / `pasta` 等）: ネイティブ静的リンクや WASM 組み込みにより CRT 不一致と IPC オーバーヘッドの双方を回避する。
+- **互換性・安全隔離が必要な Windows レガシー 32-bit DLL**: `areka`（x86/x64/arm64 補助 exe `areka-shiori-host`）や `nam`（`nam-shiori-host`）のようにアウトオブプロセスプロキシで別プロセス隔離する（`nam` 固有のアーキテクチャ詳細は [nanai-ukagaka-dev-knowledge](https://github.com/nanaisisi/nanai-ukagaka-dev-knowledge) を参照）。
 
 ## Implementation Pitfalls & Hardening Checklist
 
@@ -96,7 +96,7 @@ flowchart LR
 
 ## Related Notes
 
-- [nanai-android-mascot (nam)](../entities/nanai-android-mascot.md)
-- [nam & nanai-ghost Ecosystem Architecture](nam-and-ghost-ecosystem-architecture.md)
 - [Ukagaka Cross-Baseware Compatibility Pitfalls](ukagaka-cross-baseware-compatibility-pitfalls.md)
 - [UKG-03: SHIORI Engines Catalog](../sources/shiori-engines-catalog.md)
+- [Cross-Platform & Alternative Baseware Projects](../entities/cross-platform-baseware-projects.md)
+- [UKG-08: Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md)

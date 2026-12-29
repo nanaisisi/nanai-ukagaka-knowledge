@@ -18,8 +18,7 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | [Ukagaka Architecture Layers](wiki/concepts/ukagaka-architecture-layers.md) | `concept/architecture` | Baseware・SHIORI・SAORI・MAKOTO・PLUGIN・SSTP・Shell・Balloon の疎結合構造モデル。 |
 | [Ukagaka Cross-Baseware Compatibility Pitfalls](wiki/concepts/ukagaka-cross-baseware-compatibility-pitfalls.md) | `concept/compatibility` | 文字コード・透過優先順位・`surfaces.txt`・HiDPI・非 Windows SAORI 互換の落とし穴と対策。 |
 | [Ukagaka Distribution & Community Conventions](wiki/concepts/ukagaka-distribution-and-community-conventions.md) | `concept/conventions` | `.nar`・`updates2.dau`・GitHub Pages 配布・フリーシェル利用規約・AI 協調制作の文化的合意。 |
-| [nam & nanai-ghost Ecosystem Architecture](wiki/concepts/nam-and-ghost-ecosystem-architecture.md) | `concept/architecture` | `nam` × `nanai-ghost` の 2 リポジトリ連携、SHIORI 3 経路統合、3 層仕様ガバナンス、視覚・座標不変条件。 |
-| [SHIORI Out-of-Process Helper & stdio Pipe IPC](wiki/concepts/shiori-out-of-process-stdio-ipc.md) | `concept/ipc` | Windows CRT ヒープ不一致、`SHIORI4` アロケータ注入 C ABI vs 別プロセス `stdio` パイプ通信、`nam-shiori-host` 実装チェックリスト。 |
+| [SHIORI Out-of-Process Helper & stdio Pipe IPC](wiki/concepts/shiori-out-of-process-stdio-ipc.md) | `concept/ipc` | Windows CRT ヒープ不一致、`SHIORI4` アロケータ注入 C ABI vs 別プロセス `stdio` パイプ通信、ハイブリッド実装チェックリスト。 |
 
 ---
 
@@ -45,8 +44,6 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | [Ukagaka Dream Team](wiki/entities/ukagaka-dream-team.md) | `entity/community` | 英語圏を中心に UKADOC 英訳・YAYA 教材・国際コミュニティ支援を行うハブ。 |
 | [YAYA SHIORI Project (`YAYA-shiori`)](wiki/entities/yaya-shiori-project.md) | `entity/organization` | 文（AYA Ver.5）を継承する YAYA 本体・システム辞書・`yaya-docs`・`tama`・紺野ややめを保守する組織。 |
 | [Cross-Platform & Alternative Baseware Projects](wiki/entities/cross-platform-baseware-projects.md) | `entity/ecosystem` | Linux/Windows（`ninix` 系・`YASSP`・`areka`）・macOS（`Utatane`・`Ourin`）・Web（`Ikagaka`・`Engawa`・`Sumika`）・Android（`UKA-droid`・`Nanidroid`・`pono-droid`・`nam`）の互換ベースウェア群と周辺系譜。 |
-| [nanai-android-mascot (nam)](wiki/entities/nanai-android-mascot.md) | `entity/project` | Rust + Tauri v2 + WASM の Windows First / Android 互換ベースウェア `nam` 本体および Scoop 配布バケットの設計・構成。 |
-| [nanai-ghost](wiki/entities/nanai-ghost.md) | `entity/content` | SSP・`nam` 互換リファレンスゴースト（`mock_nanai`）・`simple2000` モジュラーシェル群・`Bad Apple!!` ベンチマーク資産。 |
 
 ---
 
@@ -55,10 +52,7 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | Synthesis Document | Code / Focus | Highlights |
 | :--- | :--- | :--- |
 | [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md) | `synthesis/catalog` | 全 95 エントリの横断一覧（安定 ID・一次/二次・死活・アーカイブ・次回監査キュー）。 |
-| [nam & nanai-ghost Spec Reference Map](wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md) | `UKG-08` | 互換ベースウェア実装（`nam`）とマルチベースウェア対応ゴースト制作（`nanai-ghost`）の仕様参照・検証マップ。 |
-| [Ukagaka Baseware Expansion Plan](wiki/synthesis/ukagaka-baseware-expansion-plan.md) | `synthesis/planning` | 主力 `nam` ＋組み込み厳密 C（`nanai-qtgaka`）＋Android Web ラッパー（`Engawa` / `Ikagaka`）の 4 ライン拡張・比較計画。 |
-| [nanai-qtgaka Phase 0 Strict-C Design](wiki/synthesis/nanai-qtgaka-phase0-design.md) | `synthesis/design` | 車両・航空機級 QM/DAL-E 非干渉境界、MISRA C / Power of 10 規約、C11 ABI ヘッダ骨格、極薄 Qt 6 アダプタ設計。 |
-| [Android Web-Wrapper Baseware Phase 0 Design](wiki/synthesis/nanai-android-web-wrappers-phase0-design.md) | `synthesis/design` | `Engawa` / `Ikagaka` 上流ライセンス監査、最小 Kotlin 透過 WebView オーバーレイ外殻（`WebViewAssetLoader` / SAF / タッチ貫通）設計と APK 実測。 |
+| [Cross-Baseware Spec Reference Map](wiki/synthesis/cross-baseware-spec-reference-map.md) | `UKG-08` | 互換ベースウェア実装とマルチベースウェア対応ゴースト制作の汎用仕様参照・検証マップ。 |
 | [Ukaben (study.shillest.net) Thematic Knowledge Hub](wiki/synthesis/ukaben-study-knowledge-hub.md) | `synthesis/hub` | うかべん全 19 回（2006–2017）の講演資料群を 6 知識クラスタ × `UKG-01`〜`UKG-08` 逆引きへ再編成したハブ索引。 |
 
 ---

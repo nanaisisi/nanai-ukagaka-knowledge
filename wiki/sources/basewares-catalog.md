@@ -26,9 +26,7 @@ x-kc-complements:
   - "/wiki/entities/cross-platform-baseware-projects.md"
   - "/wiki/concepts/ukagaka-architecture-layers.md"
   - "/wiki/concepts/ukagaka-cross-baseware-compatibility-pitfalls.md"
-  - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
-  - "/wiki/entities/nanai-android-mascot.md"
-  - "/wiki/synthesis/ukagaka-baseware-expansion-plan.md"
+  - "/wiki/synthesis/cross-baseware-spec-reference-map.md"
 aliases:
   - "UKG-02"
   - "ベースウェア目録"
@@ -38,7 +36,7 @@ aliases:
 
 ベースウェアは、ゴースト・シェル・バルーン・SHIORI・プラグインを統合実行する本体アプリケーションである。現行の基準実装は **SSP** であり、非 Windows 環境や現代的ランタイムへ展開する実装群と、歴史的系譜に大別される。
 
-> **ID 監査注記（2026-12-29）**: 旧 `UKG-02-13`（`nanai-android-mascot Scoop Bucket`）はベースウェア本体ではなく `UKG-02-06` の Windows パッケージ配布チャネルの重複登録だったため廃止・欠番とし、[nanai-android-mascot](../entities/nanai-android-mascot.md) の配布情報へ統合した。
+> **ID 監査注記（2026-12-29）**: 旧 `UKG-02-13`（`nanai-android-mascot Scoop Bucket`）はベースウェア本体ではなく `UKG-02-06` の Windows パッケージ配布チャネルの重複登録だったため廃止・欠番とし、配布情報は `UKG-02-06` 関連リポジトリ（および姉妹開発リポジトリ [nanai-ukagaka-dev-knowledge](https://github.com/nanaisisi/nanai-ukagaka-dev-knowledge)）へ統合した。
 
 ## 1. Active & Cross-Platform Basewares
 
@@ -58,7 +56,7 @@ aliases:
 | `UKG-02-17` | **UKA-droid** | Android (Google Play) | https://play.google.com/store/apps/details?id=com.hiro.ukadroid | `primary` | `active` | - | ばぐとら研究所トップ掲載の Android 向け互換ベースウェア。オーバーレイ表示・`.nar` インポート・ML Kit オンデバイス翻訳に対応。 |
 | `UKG-02-18` | **Nanidroid** | Android (Google Play) | https://play.google.com/store/apps/details?id=com.cattailsw.nanidroid | `primary` | `maintenance` | - | ばぐとら研究所トップ掲載の老舗 Android 向け互換ベースウェア。 |
 | `UKG-02-12` | **pono-droid** (`ukagaka-irono/pono-droid`) | Android (Kotlin ネイティブ) | https://github.com/ukagaka-irono/pono-droid | `primary` | `active` | - | 伺々彩乃氏による Android 向けネイティブ互換ベースウェア（Apache-2.0）。 |
-| `UKG-02-06` | **nanai-android-mascot (`nam`)** | Android / Windows (Rust + Tauri v2 + WASM) | https://github.com/nanaisisi/nanai-android-mascot | `primary` | `active` | - | SSP 互換ファーストを掲げ、静的リンク SHIORI・アウトオブプロセス DLL プロキシ・Canvas 2D でモバイル/デスクトップ両対応を目指す実装（Windows Scoop 配布情報は [nanai-android-mascot](../entities/nanai-android-mascot.md) を参照）。 |
+| `UKG-02-06` | **nanai-android-mascot (`nam`)** | Android / Windows (Rust + Tauri v2 + WASM) | https://github.com/nanaisisi/nanai-android-mascot | `primary` | `active` | - | SSP 互換ファーストを掲げ、静的リンク SHIORI・アウトオブプロセス DLL プロキシ・Canvas 2D でモバイル/デスクトップ両対応を目指す実装（開発設計は [nanai-ukagaka-dev-knowledge](https://github.com/nanaisisi/nanai-ukagaka-dev-knowledge) を参照）。 |
 
 ## 2. Historical & Legacy Basewares
 
@@ -71,15 +69,13 @@ aliases:
 ## Compatibility & Selection Notes
 
 - **ゴースト制作の基準**: 現代のゴースト開発・検証は **SSP 最新版**を第一基準とし、他ベースウェア対応を謳う場合は `surfaces.txt` の記述ゆれ・文字コード（UTF-8 vs Shift_JIS）・ネイティブ DLL 依存（SAORI / SHIORI）の差異に注意する。
-- **互換ベースウェア開発**: `UKG-01` の UKADOC 仕様と SSP 実挙動の双方を基準にするのが定石である（詳細は [nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md) を参照）。
+- **互換ベースウェア開発**: `UKG-01` の UKADOC 仕様と SSP 実挙動の双方を基準にするのが定石である（詳細は [Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md) を参照）。
 
 ## Related Notes
 
 - [UKG-01: UKADOC & ukatech Specifications](ukadoc-and-ukatech-specifications.md)
 - [Cross-Baseware Compatibility Pitfalls](../concepts/ukagaka-cross-baseware-compatibility-pitfalls.md)
 - [ukatech & SSP Ecosystem](../entities/ukatech-and-ssp-ecosystem.md)
-- [Cross-Platform Baseware Projects](../entities/cross-platform-baseware-projects.md)
-- [nanai-android-mascot (nam)](../entities/nanai-android-mascot.md)
+- [Cross-Platform & Alternative Baseware Projects](../entities/cross-platform-baseware-projects.md)
 - [Master Resource Catalog](../synthesis/master-resource-catalog.md)
-- [nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)
-- [Ukagaka Baseware Expansion Plan](../synthesis/ukagaka-baseware-expansion-plan.md)
+- [Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md)

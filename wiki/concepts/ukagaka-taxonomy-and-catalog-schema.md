@@ -38,7 +38,7 @@ aliases:
 | `UKG-05` | 開発ツール・テンプレート・AI 支援 | さとりすと2、`tamacs`、`kosui`、`ukagaka-developer`、`ukagaka-satori-helper`、テンプレート、CI/Pages 配布 | [Dev Tools & AI Workflows Catalog](../sources/dev-tools-and-ai-workflows-catalog.md) |
 | `UKG-06` | 配布・検索・ポータル・ニュース・コミュニティ | ばぐとら研究所、ゴーストキャプターさくら、うかフィード、ghost-log、GHOST TOWN / BALLOON TOWN、うかろだ。2nd、Ukagaka Dream Team | [Portals, Community & Archives Catalog](../sources/portals-community-and-archives-catalog.md) |
 | `UKG-07` | 歴史・文化・アーカイブ・消失資料保全 | 初期本家（うさださくら / MATERIA）、Disc-2、伺かwiki 過去ログ、Wayback Machine 参照基準、制作マナー・AI ガイドライン | [Portals, Community & Archives Catalog](../sources/portals-community-and-archives-catalog.md) |
-| `UKG-08` | 互換実装・検証観点（`nam` & `nanai-ghost`） | 公開可能な粒度でのベースウェア互換実装・ゴースト制作の仕様参照マップと検証観点 | [nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md) |
+| `UKG-08` | 互換実装・検証観点 | 公開可能な粒度でのベースウェア互換実装・マルチベースウェアゴースト制作の仕様参照マップと検証観点 | [Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md) |
 
 ## 2. Controlled Vocabulary for Resource Metadata
 
@@ -75,4 +75,4 @@ aliases:
 
 - [Ukagaka Architecture Layers](ukagaka-architecture-layers.md)
 - [Master Resource Catalog](../synthesis/master-resource-catalog.md)
-- [nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)
+- [Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md)

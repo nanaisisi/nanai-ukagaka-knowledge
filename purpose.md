@@ -18,7 +18,7 @@ status: stable
 1. **散逸しやすい伺か資料群の地図化**: 2000 年初頭の `materia` 時代から現代の `ukatech`・SSP・新世代 SHIORI（Pasta / 蒼空 / 湊）・AI 支援（MCP / スキル）に至る資料を、8 大分類（`UKG-01`〜`UKG-08`）で一貫して整理する。
 2. **一次仕様への最短導線**: 仕様を推測せず常に一次情報源（UKADOC / `ukadoc-spec` / SSP ヘルプ / 各 SHIORI 公式 docs / `ukagaka-doc` MCP）へ到達できる構造を維持する。
 3. **リンク切れ・歴史的資料の保全**: 伺か界隈は個人サイト移転・閉鎖が多いため、`dead-archived` 状態や Wayback Machine 退避先をメタデータとして明示し、歴史的文脈の断絶を防ぐ。
-4. **実装と制作の実用ハブ**: 汎用的な公開目録でありつつ、SSP 互換ベースウェア実装（`nanai-android-mascot` / `nam`）およびマルチベースウェア対応ゴースト制作（`nanai-ghost`）で必要となる仕様参照・検証観点を構造化する。
+4. **実装と制作の実用ハブ**: 汎用的な公開目録として、SSP 互換ベースウェア実装およびマルチベースウェア対応ゴースト制作で共通に必要となる仕様参照・検証観点（`UKG-08`）を構造化する。メンテナ自身の個別プロジェクト設計（`nam` / `nanai-ghost` / 派生検証ライン）は姉妹リポジトリ [nanai-ukagaka-dev-knowledge](https://github.com/nanaisisi/nanai-ukagaka-dev-knowledge) へ分離して管理する。
 
 ## Scope & Boundaries
 
@@ -26,18 +26,18 @@ status: stable
 | :--- | :--- | :--- |
 | Public Technical Specs & Tools | UKADOC、SSP、各種 SHIORI、ベースウェア、SAORI/MAKOTO/PLUGIN、開発ツール、MCP/スキル、`llms.txt` | プライベート環境固有のローカルパス・認証情報・非公開メモ |
 | Community & Historical Records | ポータル、検索・更新フィード、英語圏コミュニティ、歴史的ベースウェア・過去ログ・Wayback 案内 | 個別ゴーストの台詞・画像・辞書の無断転載や網羅的レビュー |
-| Implementation Reference (`UKG-08`) | `nam` / `nanai-ghost` に共通する公開可能な仕様参照マトリクスと互換検証観点 | 非公開リポジトリの内部運用・個人端末インベントリ |
+| Implementation Reference (`UKG-08`) | 互換ベースウェア実装・マルチベースウェアゴースト制作に共通する公開仕様参照マトリクスと検証観点 | 特定プロジェクト固有の設計書・内部運用・個人端末インベントリ |
 
 ## Positioning vs. Community AI Tools
 
 一般のゴースト制作者（SSP 上で YAYA / 里々 / 華和梨のゴーストを制作する層）の実制作は、コミュニティ提供の AI ツール群（`ukagaka-developer`・`ukagaka-satori-helper`・`ukagaka-doc` MCP・SSP 内蔵 MCP・各公式 `llms.txt`）と公式テンプレートで完結する。本 Vault はそれらと競合するのではなく、以下のように役割を分担する。
 
 - **コミュニティ製 AI ツール群（Action / Live Lookup 層）**: SSP 前提の辞書執筆・静的検査・実機検証・最新仕様の逐次検索・稼働中 SSP 操作を担う。
-- **本 Vault（Map / Synthesis / Preservation 層）**: **所有者自身の長期知識基盤**および**ベースウェア実装者・マルチベースウェア検証者（`nam` / `nanai-ghost` 等）向けリファレンス**に軸足を置き、エコシステム全体地図・仕様境界と互換罠・歴史的背景（うかべん等）・リンク死活とアーカイブ保全を維持する。
+- **本 Vault（Map / Synthesis / Preservation 層）**: 伺かエコシステム全体地図・仕様境界と互換罠・汎用 IPC 設計・歴史的背景（うかべん等）・リンク死活とアーカイブ保全を維持する汎用知識基盤に軸足を置く。
 
 ## Known Biases & Coverage Caveats
 
-- **自作リポジトリ系への比重の偏り**: 本 Vault は汎用目録とメンテナ自身の開発プロジェクト（`nam` / `nanai-ghost`・派生ベースウェア構想等）の設計基盤を兼ねているため、自作リポジトリや互換実装観点のノート比率が高い。これはエコシステム内での優先度・優劣を意味するものではない。
+- **ベースウェア実装・最新技術観点への比重**: メンテナ自身の互換ベースウェア開発関心から整理を始めた経緯により、一次仕様・クロスプラットフォーム互換ベースウェア・SHIORI 実行境界に関する記述比率が比較的高い（自作プロジェクト固有の設計・計画は `nanai-ukagaka-dev-knowledge` へ分離済み）。これはエコシステム内での優先度・優劣を意味するものではない。
 - **時代・調査時期の偏り**: 現行の `ukatech`・SSP・近年の AI/MCP 連携および「うかべん（2006–2017）」の資料比重が高く、2000 年代〜2010 年代の個人解説サイト・各種 SAORI/PLUGIN・中間世代の資料群は継続調査・補完対象である。
 
 ## Open Maintenance Theses

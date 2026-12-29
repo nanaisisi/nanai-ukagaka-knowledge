@@ -22,7 +22,7 @@ x-kc-complements:
   - "/wiki/concepts/ukagaka-architecture-layers.md"
   - "/wiki/sources/ukadoc-and-ukatech-specifications.md"
   - "/wiki/sources/basewares-catalog.md"
-  - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
+  - "/wiki/synthesis/cross-baseware-spec-reference-map.md"
 aliases:
   - "伺か互換実装の落とし穴"
   - "マルチベースウェア互換注意点"
@@ -76,4 +76,4 @@ aliases:
 - [UKG-01: UKADOC & ukatech Specifications](../sources/ukadoc-and-ukatech-specifications.md)
 - [UKG-02: Basewares Catalog](../sources/basewares-catalog.md)
 - [Cross-Platform Baseware Projects](../entities/cross-platform-baseware-projects.md)
-- [UKG-08: nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)
+- [UKG-08: Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md)

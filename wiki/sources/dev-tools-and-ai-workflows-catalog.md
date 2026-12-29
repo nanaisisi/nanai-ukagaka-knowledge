@@ -29,8 +29,7 @@ x-kc-complements:
   - "/wiki/entities/ukatech-and-ssp-ecosystem.md"
   - "/wiki/entities/yaya-shiori-project.md"
   - "/wiki/concepts/ukagaka-distribution-and-community-conventions.md"
-  - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
-  - "/wiki/entities/nanai-ghost.md"
+  - "/wiki/synthesis/cross-baseware-spec-reference-map.md"
 aliases:
   - "UKG-05"
   - "開発ツール・AI ワークフロー目録"
@@ -55,7 +54,7 @@ aliases:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `UKG-05-09` | **紺野ややめ (`konnoyayame`)** | YAYA | https://github.com/YAYA-shiori/konnoyayame | `primary` | `active` | - | YAYA 公式代表テンプレートゴースト。標準構成と AI/CLI 検証フロー（`tamacs` 等）に対応。 |
 | `UKG-05-10` | **ポストと狛犬 (`POST_and_KOMAINU_V2`)** | 里々 (SATORI) | https://github.com/ukatech/POST_and_KOMAINU_V2 | `primary` | `active` | - | 里々の公式代表サンプル・テンプレートゴースト。UTF-8・Unicode 版 `satori.dll` および最新 SSP 向けに改修保守。 |
-| `UKG-05-15` | **`nanai-ghost`（互換検証リファレンス群）** | SSP / `nam` 他（SATORI / YAYA / Pasta） | https://github.com/nanaisisi/nanai-ghost | `secondary` | `active` | - | マルチベースウェア互換検証用リファレンスゴースト（`mock_nanai`）・`simple2000` モジュラーシェル群・`Bad Apple!!` ベンチマーク計画（詳細: [nanai-ghost](../entities/nanai-ghost.md)）。 |
+| `UKG-05-15` | **`nanai-ghost`（互換検証リファレンス群）** | SSP / `nam` 他（SATORI / YAYA / Pasta） | https://github.com/nanaisisi/nanai-ghost | `secondary` | `active` | - | マルチベースウェア互換検証用リファレンスゴースト（`mock_nanai`）・`simple2000` モジュラーシェル群・`Bad Apple!!` ベンチマーク計画（開発詳細は [nanai-ukagaka-dev-knowledge](https://github.com/nanaisisi/nanai-ukagaka-dev-knowledge) を参照）。 |
 
 ## 3. AI-Assisted Development Skills & MCP Infrastructure
 
@@ -100,5 +99,5 @@ aliases:
 - [Distribution & Community Conventions](../concepts/ukagaka-distribution-and-community-conventions.md)
 - [ukatech & SSP Ecosystem](../entities/ukatech-and-ssp-ecosystem.md)
 - [YAYA SHIORI Project](../entities/yaya-shiori-project.md)
-- [nanai-ghost](../entities/nanai-ghost.md)
+- [Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md)
 - [Master Resource Catalog](../synthesis/master-resource-catalog.md)

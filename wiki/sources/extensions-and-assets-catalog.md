@@ -25,7 +25,7 @@ x-kc-complements:
   - "/wiki/concepts/ukagaka-architecture-layers.md"
   - "/wiki/concepts/ukagaka-cross-baseware-compatibility-pitfalls.md"
   - "/wiki/concepts/ukagaka-distribution-and-community-conventions.md"
-  - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
+  - "/wiki/synthesis/cross-baseware-spec-reference-map.md"
 aliases:
   - "UKG-04"
   - "拡張モジュール・表現資産目録"
@@ -74,4 +74,4 @@ aliases:
 - [Cross-Baseware Compatibility Pitfalls](../concepts/ukagaka-cross-baseware-compatibility-pitfalls.md)
 - [Distribution & Community Conventions](../concepts/ukagaka-distribution-and-community-conventions.md)
 - [Master Resource Catalog](../synthesis/master-resource-catalog.md)
-- [nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)
+- [Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md)

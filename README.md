@@ -19,13 +19,13 @@
 
 1. **一次仕様を起点とした正確な目録化**: UKADOC Project・SSP 公式・`ukatech`・各 SHIORI 公式リポジトリ等の一次情報源を中核に整理します。
 2. **一次/二次・死活・アーカイブの明示**: 長期運用される伺かエコシステムの特性を踏まえ、各資料に **出典区分（`primary` / `secondary` / `archive`）**・**リンク状態（`active` / `maintenance` / `legacy` / `dead-archived`）**・**アーカイブ参照先** を記録します。
-3. **ベースウェア実装とゴースト制作の双方を支援**: 汎用的な伺か資料目録として公開可能な品質を保ちつつ、自作ベースウェア（`nanai-android-mascot` / `nam`）およびゴースト資産（`nanai-ghost`）の開発・互換検証に使う参照マップを併設します。
+3. **ベースウェア実装とゴースト制作の双方を支援**: 汎用的な伺か資料目録・共通知識として公開可能な品質を保ちつつ、互換ベースウェア実装とマルチベースウェア対応ゴースト制作に共通する仕様参照マップ（`UKG-08`）を併設します。メンテナ自身の個別プロジェクト設計（`nam` / `nanai-ghost` / 派生検証ライン）は姉妹リポジトリ **[nanai-ukagaka-dev-knowledge](https://github.com/nanaisisi/nanai-ukagaka-dev-knowledge)** へ分離しています。
 
 ## 収録内容の偏りに関する注意
 
-本リポジトリはメンテナ個人の調査・開発メモを整理して公開しているため、現時点では以下の偏りがあります。
+本リポジトリはメンテナ個人の調査メモをもとに整理して公開しているため、現時点では以下の偏りがあります。
 
-- **自作リポジトリ・互換ベースウェア観点への偏り**: 汎用的な伺か資料目録を目指しつつも、メンテナ自身の開発プロジェクト（`nam` / `nanai-ghost` および組み込み・Android 向け派生検証計画等）の設計・検証ノートをそのまま同居させているため、自作系リポジトリやベースウェア実装者向けトピックの比率が高くなっています。掲載量や詳細度はエコシステム内での重要度・優劣を示すものではありません。
+- **ベースウェア実装・最新技術観点への偏り**: メンテナ自身の互換ベースウェア開発関心から整理を始めた経緯により、一次仕様・クロスプラットフォーム互換ベースウェア・SHIORI 実行境界（IPC）といった技術観点の記述が比較的厚くなっています。掲載量や詳細度はエコシステム内での重要度・優劣を示すものではありません。
 - **時代・時期の偏り**: 現行の `ukatech`・SSP・主要/新世代 SHIORI・近年の AI/MCP 連携ツール群や、公開アーカイブがまとまっている「うかべん（2006–2017）」の記述が厚い一方、2000 年代〜2010 年代の個人サイト・解説記事・各種 SAORI/PLUGIN・当時の開発文化全般には未調査・未収録の領域が多く残っています。
 
 不足している一次資料や歴史資料の追加、偏りの是正につながる情報提供（Issue / Pull Request）を歓迎します。
@@ -41,12 +41,13 @@
 | `UKG-05` | 開発ツール・テンプレート・AI 支援・ワークフロー | [Dev Tools & AI Workflows Catalog](wiki/sources/dev-tools-and-ai-workflows-catalog.md) |
 | `UKG-06` | 配布・検索・ポータル・ニュース・コミュニティ | [Portals, Community & Archives Catalog](wiki/sources/portals-community-and-archives-catalog.md) |
 | `UKG-07` | 歴史・文化・アーカイブ・消失資料保全 | [Portals, Community & Archives Catalog](wiki/sources/portals-community-and-archives-catalog.md) |
-| `UKG-08` | 互換実装・検証観点（`nam` & `nanai-ghost` 参照マップ） | [nam & nanai-ghost Spec Reference Map](wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md) |
+| `UKG-08` | 互換実装・検証観点（ベースウェア実装・マルチベースウェア制作参照マップ） | [Cross-Baseware Spec Reference Map](wiki/synthesis/cross-baseware-spec-reference-map.md) |
 
 ## クイックナビゲーション
 
 - **全資料横断マスター目録**: [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md)
-- **`nam` 系アーキテクチャ＆拡張計画**: [nanai-android-mascot (`nam`)](wiki/entities/nanai-android-mascot.md) / [nanai-ghost](wiki/entities/nanai-ghost.md) / [Baseware Expansion Plan](wiki/synthesis/ukagaka-baseware-expansion-plan.md) / [SHIORI stdio Pipe IPC](wiki/concepts/shiori-out-of-process-stdio-ipc.md)
+- **互換ベースウェア実装・IPC 設計知見**: [Cross-Baseware Spec Reference Map](wiki/synthesis/cross-baseware-spec-reference-map.md) / [Cross-Baseware Compatibility Pitfalls](wiki/concepts/ukagaka-cross-baseware-compatibility-pitfalls.md) / [SHIORI stdio Pipe IPC](wiki/concepts/shiori-out-of-process-stdio-ipc.md)
+- **メンテナ自作系開発ナレッジ（姉妹リポジトリ）**: [nanai-ukagaka-dev-knowledge](https://github.com/nanaisisi/nanai-ukagaka-dev-knowledge)（`nam` / `nanai-ghost` / 派生 PoC 設計）
 - **うかべん（`study.shillest.net`）知識ハブ＆全 19 回完全目録**: [Ukaben Thematic Knowledge Hub](wiki/synthesis/ukaben-study-knowledge-hub.md) / [Complete Session Catalog](wiki/sources/ukaben-complete-session-catalog.md)
 - **Vault マスターインデックス**: [Master Index](index.md) / [Wiki Directory Index](wiki/index.md)
 - **分類体系と目録メタデータ規約**: [Ukagaka Taxonomy & Catalog Schema](wiki/concepts/ukagaka-taxonomy-and-catalog-schema.md)

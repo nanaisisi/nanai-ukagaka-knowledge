@@ -24,7 +24,7 @@ x-kc-complements:
   - "/wiki/sources/dev-tools-and-ai-workflows-catalog.md"
   - "/wiki/entities/ukatech-and-ssp-ecosystem.md"
   - "/wiki/entities/yaya-shiori-project.md"
-  - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
+  - "/wiki/synthesis/cross-baseware-spec-reference-map.md"
 aliases:
   - "UKG-03"
   - "SHIORI 目録"
@@ -88,4 +88,4 @@ SHIORI（栞）はベースウェアから受け取ったイベントに対し�
 - [UKG-05: Dev Tools & AI Workflows Catalog](dev-tools-and-ai-workflows-catalog.md)
 - [YAYA SHIORI Project](../entities/yaya-shiori-project.md)
 - [Master Resource Catalog](../synthesis/master-resource-catalog.md)
-- [nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)
+- [Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md)

@@ -18,7 +18,7 @@ generated:
 x-kc-complements:
   - "/wiki/concepts/ukagaka-taxonomy-and-catalog-schema.md"
   - "/wiki/sources/ukadoc-and-ukatech-specifications.md"
-  - "/wiki/synthesis/nam-and-nanai-ghost-spec-reference-map.md"
+  - "/wiki/synthesis/cross-baseware-spec-reference-map.md"
 aliases:
   - "伺かの基本構造"
   - "伺かアーキテクチャ層"
@@ -66,4 +66,4 @@ flowchart TB
 
 - [Ukagaka Taxonomy & Catalog Schema](ukagaka-taxonomy-and-catalog-schema.md)
 - [UKADOC & ukatech Specifications](../sources/ukadoc-and-ukatech-specifications.md)
-- [nam & nanai-ghost Spec Reference Map](../synthesis/nam-and-nanai-ghost-spec-reference-map.md)
+- [Cross-Baseware Spec Reference Map](../synthesis/cross-baseware-spec-reference-map.md)
