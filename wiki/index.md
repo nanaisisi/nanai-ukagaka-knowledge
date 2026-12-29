@@ -32,3 +32,4 @@ Compiled knowledge directory for this OKF v0.3 bundle (see [Master Index](../ind
 - [Master Resource Catalog (Ukagaka Knowledge Directory)](synthesis/master-resource-catalog.md)
 - [UKG-08: Cross-Baseware Implementation & Multi-Baseware Ghost Spec Reference Map](synthesis/cross-baseware-spec-reference-map.md)
 - [Ukaben (study.shillest.net) Thematic Knowledge Hub](synthesis/ukaben-study-knowledge-hub.md)
+- [Vault Expansion Backlog & Uncataloged Resource Queue](synthesis/catalog-expansion-backlog.md)

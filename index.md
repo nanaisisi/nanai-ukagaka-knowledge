@@ -54,6 +54,7 @@ Welcome to the **Knowledge Compiler** master index for `nanai-ukagaka-knowledge`
 | [Master Resource Catalog](wiki/synthesis/master-resource-catalog.md) | `synthesis/catalog` | 全 95 エントリの横断一覧（安定 ID・一次/二次・死活・アーカイブ・次回監査キュー）。 |
 | [Cross-Baseware Spec Reference Map](wiki/synthesis/cross-baseware-spec-reference-map.md) | `UKG-08` | 互換ベースウェア実装とマルチベースウェア対応ゴースト制作の汎用仕様参照・検証マップ。 |
 | [Ukaben (study.shillest.net) Thematic Knowledge Hub](wiki/synthesis/ukaben-study-knowledge-hub.md) | `synthesis/hub` | うかべん全 19 回（2006–2017）の講演資料群を 6 知識クラスタ × `UKG-01`〜`UKG-08` 逆引きへ再編成したハブ索引。 |
+| [Vault Expansion Backlog & Resource Queue](wiki/synthesis/catalog-expansion-backlog.md) | `synthesis/planning` | 駄でべ・うかどん・玄関口未収録基本サイト・公式 Org 未収録リポ・GitHub トピック資産・今後の解説ノート拡充案の一元バックログ。 |
 
 ---
 
